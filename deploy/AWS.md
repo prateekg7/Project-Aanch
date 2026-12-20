@@ -1,4 +1,4 @@
-# Deploy SheetLahar Santa
+# Deploy Project Aanch
 
 Use a dedicated AWS project or stack for the public demo. Demo identities are chosen by the browser. Keep its table, Cognito pool, SNS subscriptions and area registry limited to synthetic relief operations. Production is the default value of `Environment`.
 

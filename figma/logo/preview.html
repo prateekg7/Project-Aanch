@@ -3,82 +3,64 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>Project Aanch / Project Dhup — Kambal Pin Logo</title>
+  <title>Project Aanch — Dark &amp; Light Logo Kit</title>
   <style>
-    :root{--pine:#081d1b;--deep:#0f2d2a;--cream:#fff5dc;--parchment:#f2e8cd;--mint:#86e4b5;--crimson:#ff5263}
+    :root{--pine:#081d1b;--deep:#0f2d2a;--cream:#fff5dc;--parchment:#f2e8cd;--mint:#86e4b5;--crimson:#ff5263;--emerald:#126b54}
     *{box-sizing:border-box}
     body{margin:0;padding:36px 24px;background:#061513;color:var(--cream);font-family:Outfit,system-ui,-apple-system,sans-serif}
-    main{max-width:1120px;margin:0 auto;display:grid;gap:24px}
-    h1{margin:0;font-size:2.15rem;letter-spacing:-.02em}
+    main{max-width:1080px;margin:0 auto;display:grid;gap:24px}
+    h1{margin:0;font-size:2.1rem;letter-spacing:-.02em}
     .kicker{color:var(--mint);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-    .top{display:grid;grid-template-columns:300px 1fr;gap:18px}
-    .card{background:var(--deep);border:1px solid #1e4640;border-radius:24px;padding:26px;display:grid;gap:14px;align-content:center}
-    .hero{justify-items:center;border-color:var(--mint)}
-    .lockup{display:flex;align-items:center;gap:22px}
-    .lockup.dark{background:var(--pine)}
-    .lockup.light{background:var(--parchment);color:var(--pine);border-color:transparent}
-    .lockup b{display:block;font-size:2.15rem;letter-spacing:-.02em}
-    .lockup small{display:block;margin-top:4px;font-size:.98rem;color:var(--mint)}
-    .lockup.light small{color:#365c50}
-    .compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-    .strip{display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap}
-    .strip figure{margin:0;display:grid;justify-items:center;gap:8px;color:#a9c7bc;font-size:.82rem}
-    .note{color:#a9c7bc;font-size:.9rem;margin:0}
-    @media(max-width:780px){.top{grid-template-columns:1fr}.lockup{flex-direction:column;text-align:center}}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+    .card{border-radius:26px;padding:30px;display:grid;gap:18px;justify-items:center;text-align:center}
+    .card.dark{background:var(--pine);border:1px solid #1e4640}
+    .card.light{background:var(--parchment);color:var(--pine);border:1px solid #d8cdb0}
+    .card.light .kicker{color:var(--emerald)}
+    .lockup{display:flex;align-items:center;gap:18px;text-align:left}
+    .lockup b{display:block;font-size:2rem;letter-spacing:-.02em}
+    .lockup small{display:block;margin-top:3px;font-size:.95rem;color:var(--mint)}
+    .card.light .lockup small{color:var(--emerald)}
+    .strip{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;justify-content:center}
+    .strip figure{margin:0;display:grid;justify-items:center;gap:6px;font-size:.78rem;opacity:.82}
   </style>
 </head>
 <body>
   <main>
     <header>
-      <div class="kicker">Project Aanch / Project Dhup · Refined Mark</div>
-      <h1>The Kambal Pin — Open House</h1>
+      <div class="kicker">Project Aanch · Finalized Kambal Pin</div>
+      <h1>Dark &amp; Light Logo Variants</h1>
     </header>
-    <div class="top">
-      <section class="card hero">
-        <img src="./mark.svg" width="216" height="216" alt="Kambal Pin hero logo"/>
-        <span class="kicker">Hero Mark · ≥ 48px</span>
-      </section>
-      <div style="display:grid;gap:18px">
-        <section class="card lockup dark">
-          <img src="./mark.svg" width="96" height="96" alt=""/>
-          <div><b>Project Aanch</b><small>Warmth before the fog · Verified winter relief</small></div>
-        </section>
-        <section class="card lockup light">
-          <img src="./mark.svg" width="96" height="96" alt=""/>
-          <div><b>Project Dhup</b><small>Warmth before the fog · Verified winter relief</small></div>
-        </section>
-      </div>
-    </div>
-    <section class="compare">
-      <div class="card">
-        <div class="kicker">Optical Small Fix (mark-small.svg)</div>
-        <div class="strip">
-          <figure><img src="./mark-small.svg" width="16" height="16" alt=""/>16px</figure>
-          <figure><img src="./mark-small.svg" width="24" height="24" alt=""/>24px</figure>
-          <figure><img src="./mark-small.svg" width="32" height="32" alt=""/>32px</figure>
-          <figure><img src="./mark-small.svg" width="40" height="40" alt=""/>40px</figure>
+    <section class="grid">
+      <article class="card dark">
+        <span class="kicker">Dark Version · UI &amp; Night Slides</span>
+        <img src="./logo-dark.svg" width="180" height="180" alt="Project Aanch dark logo"/>
+        <div class="lockup">
+          <img src="./logo-dark.svg" width="58" height="58" alt=""/>
+          <div><b>Project Aanch</b><small>Warmth before the fog</small></div>
         </div>
-        <p class="note">Thicker strokes, larger pin interior, single bold crimson beacon, no hairline stitch — stays crisp in browser tabs.</p>
-      </div>
-      <div class="card">
-        <div class="kicker">Hero Detail (mark.svg)</div>
         <div class="strip">
-          <figure><img src="./mark.svg" width="48" height="48" alt=""/>48px</figure>
-          <figure><img src="./mark.svg" width="72" height="72" alt=""/>72px</figure>
-          <figure><img src="./mark.svg" width="112" height="112" alt=""/>112px</figure>
+          <figure><img src="./logo-dark-small.svg" width="16" height="16" alt=""/>16px</figure>
+          <figure><img src="./logo-dark-small.svg" width="24" height="24" alt=""/>24px</figure>
+          <figure><img src="./logo-dark-small.svg" width="32" height="32" alt=""/>32px</figure>
+          <figure><img src="./logo-dark.svg" width="48" height="48" alt=""/>48px</figure>
+          <figure><img src="./logo-dark.svg" width="72" height="72" alt=""/>72px</figure>
         </div>
-        <p class="note">Full crossed crimson kambal with hem stitch, open-wall mint shelter (no floor), and hearth spark.</p>
-      </div>
-    </section>
-    <section class="compare">
-      <div class="card lockup dark">
-        <img src="./mark.svg" width="64" height="64" alt=""/>
-        <div><b style="font-size:1.65rem">Project Dhup</b><small>Warmth before the fog</small></div>
-      </div>
-      <div class="card lockup light">
-        <img src="./mark.svg" width="64" height="64" alt=""/>
-        <div><b style="font-size:1.65rem">Project Aanch</b><small>Warmth before the fog</small></div>
-      </div>
+      </article>
+      <article class="card light">
+        <span class="kicker">Light Version · Print, Posters &amp; White Slides</span>
+        <img src="./logo-light.svg" width="180" height="180" alt="Project Aanch light logo"/>
+        <div class="lockup">
+          <img src="./logo-light.svg" width="58" height="58" alt=""/>
+          <div><b>Project Aanch</b><small>Warmth before the fog</small></div>
+        </div>
+        <div class="strip">
+          <figure><img src="./logo-light-small.svg" width="16" height="16" alt=""/>16px</figure>
+          <figure><img src="./logo-light-small.svg" width="24" height="24" alt=""/>24px</figure>
+          <figure><img src="./logo-light-small.svg" width="32" height="32" alt=""/>32px</figure>
+          <figure><img src="./logo-light.svg" width="48" height="48" alt=""/>48px</figure>
+          <figure><img src="./logo-light.svg" width="72" height="72" alt=""/>72px</figure>
+        </div>
+      </article>
     </section>
   </main>
 </body>

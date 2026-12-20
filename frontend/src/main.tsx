@@ -46,9 +46,17 @@ function InlineLoading({label}:{label:string}){
 }
 function StartupScreen(){
  return <div className="startup-screen" role="status">
-   <img src="/logo.svg" width="56" height="56" alt="" style={{borderRadius:14}}/>
+   <BrandMark size={56}/>
    <strong>Project Aanch</strong><span>{tr("Opening your relief workspace…")}</span>
  </div>
+}
+
+function BrandMark({size}:{size:number}){
+ const small=size<=32?'-small':''
+ return <span className="aanch-mark" aria-hidden="true">
+   <img src={`/logo${small}.svg`} width={size} height={size} alt=""/>
+   <img src={`/logo-dark${small}.svg`} width={size} height={size} alt=""/>
+ </span>
 }
 
 function ThemeToggle({role}:{role:Role|'HOME'}){
@@ -153,7 +161,7 @@ function App(){
  }
  if(!home&&!area&&!error)return <StartupScreen/>
  return <div className="app" data-role={home?'HOME':role} data-effects={winter}><main><header className="masthead">
- <button className="masthead-brand" onClick={showHome} aria-label={tr("Home")}><img src="/logo-small.svg" width="28" height="28" alt="" aria-hidden="true" style={{borderRadius:7,display:'block'}}/><span>Project Aanch</span></button>
+ <button className="masthead-brand" onClick={showHome} aria-label={tr("Home")}><BrandMark size={28}/><span>Project Aanch</span></button>
  {(demo||area?.sample)&&<small className="environment-note">{area?.sample?tr("Demo"):tr("Local access")}</small>}
  <nav className="workspaces" aria-label={tr("Workspaces")}>
    <button aria-current={home?'page':undefined} onClick={showHome}>{tr("Home")}</button>
@@ -184,7 +192,7 @@ function App(){
  </>} </div></WorkspaceNavigation.Provider></main>
  <footer className="site-footer">
    <div className="footer-brand">
-     <strong><img src="/logo-small.svg" width="24" height="24" alt="" aria-hidden="true" style={{borderRadius:6,display:'block'}}/>Project Aanch</strong>
+     <strong><BrandMark size={24}/>Project Aanch</strong>
      <p>{tr("Winter relief coordination")}{area?' · '+area.name:''}</p>
    </div>
    <div className="footer-links" role="navigation" aria-label={tr("Footer workspaces")}>

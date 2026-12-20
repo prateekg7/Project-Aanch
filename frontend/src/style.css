@@ -53,3 +53,7 @@ option {color:var(--ink);background:var(--panel)}
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after {animation:none!important;transition:none!important}
 }
+
+.aanch-mark { display:inline-flex; flex:none }
+.aanch-mark img:last-child, [data-theme="dark"] .aanch-mark img:first-child { display:none }
+[data-theme="dark"] .aanch-mark img:last-child { display:block }

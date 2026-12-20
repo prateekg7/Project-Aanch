@@ -1,3 +1,4 @@
+import {request} from './request'
 import {UserManager,WebStorageStateStore} from 'oidc-client-ts'
 import type {Client,Role} from '../types'
 const env=import.meta.env
@@ -30,7 +31,7 @@ export function client(area:string,role:Role,token?:string):Client{
       if(demo){headers['x-demo-role']=role; headers['x-demo-user-id']='demo-'+role.toLowerCase()}
       else if(token) headers.Authorization='Bearer '+token
     }
-    const response=await fetch(base+path,{headers,signal:AbortSignal.timeout(path.startsWith('/areas')?15000:35000),method:body?'POST':'GET',body:body?JSON.stringify(body):undefined})
+    const response=await request(base,path,headers,body)
     const result=await response.json().catch(()=>({message:'The relief service returned an unreadable response.'}))
     if(!response.ok)throw new Error([result.message||result.error||('Request failed ('+response.status+')'),result.alternative_stop?'Suggested stop: '+(typeof result.alternative_stop==='string'?result.alternative_stop:result.alternative_stop.name):''].filter(Boolean).join(' · '))
     return result
