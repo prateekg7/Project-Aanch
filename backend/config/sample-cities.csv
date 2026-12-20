@@ -1,0 +1,110 @@
+city,state,lat,lng,aliases
+Visakhapatnam,Andhra Pradesh,17.687,83.219,Vizag
+Vijayawada,Andhra Pradesh,16.506,80.648,
+Tirupati,Andhra Pradesh,13.629,79.419,
+Kurnool,Andhra Pradesh,15.828,78.037,
+Itanagar,Arunachal Pradesh,27.084,93.605,
+Tawang,Arunachal Pradesh,27.586,91.859,
+Guwahati,Assam,26.144,91.736,Dispur
+Dibrugarh,Assam,27.472,94.912,
+Silchar,Assam,24.833,92.779,
+Gaya,Bihar,24.796,85.001,
+Muzaffarpur,Bihar,26.120,85.365,
+Bhagalpur,Bihar,25.242,86.985,
+Raipur,Chhattisgarh,21.252,81.63,
+Bilaspur,Chhattisgarh,22.08,82.14,
+Panaji,Goa,15.49,73.828,Panjim
+Margao,Goa,15.284,73.986,Madgaon
+Ahmedabad,Gujarat,23.023,72.571,Amdavad
+Gandhinagar,Gujarat,23.216,72.637,
+Surat,Gujarat,21.17,72.831,
+Vadodara,Gujarat,22.307,73.181,Baroda
+Rajkot,Gujarat,22.303,70.802,
+Bhuj,Gujarat,23.242,69.667,
+Gurugram,Haryana,28.459,77.026,Gurgaon
+Faridabad,Haryana,28.409,77.317,
+Hisar,Haryana,29.15,75.722,
+Karnal,Haryana,29.686,76.99,
+Shimla,Himachal Pradesh,31.105,77.173,Simla
+Dharamshala,Himachal Pradesh,32.219,76.324,Dharamsala
+Manali,Himachal Pradesh,32.243,77.189,
+Ranchi,Jharkhand,23.344,85.31,
+Jamshedpur,Jharkhand,22.805,86.202,
+Dhanbad,Jharkhand,23.796,86.431,
+Bengaluru,Karnataka,12.972,77.595,Bangalore
+Mysuru,Karnataka,12.296,76.639,Mysore
+Mangaluru,Karnataka,12.914,74.856,Mangalore
+Hubballi,Karnataka,15.365,75.125,Hubli
+Kalaburagi,Karnataka,17.33,76.834,Gulbarga
+Thiruvananthapuram,Kerala,8.524,76.937,Trivandrum
+Kochi,Kerala,9.981,76.3,Cochin Ernakulam
+Kozhikode,Kerala,11.258,75.78,Calicut
+Thrissur,Kerala,10.527,76.214,Trichur
+Bhopal,Madhya Pradesh,23.26,77.413,
+Indore,Madhya Pradesh,22.72,75.858,
+Jabalpur,Madhya Pradesh,23.182,79.986,
+Gwalior,Madhya Pradesh,26.218,78.183,
+Ujjain,Madhya Pradesh,23.177,75.788,
+Mumbai,Maharashtra,19.076,72.878,Bombay
+Pune,Maharashtra,18.52,73.857,Poona
+Nagpur,Maharashtra,21.146,79.088,
+Nashik,Maharashtra,19.997,73.79,Nasik
+Chhatrapati Sambhajinagar,Maharashtra,19.877,75.343,Aurangabad
+Thane,Maharashtra,19.218,72.978,
+Navi Mumbai,Maharashtra,19.034,73.03,
+Kolhapur,Maharashtra,16.705,74.243,
+Imphal,Manipur,24.817,93.937,
+Shillong,Meghalaya,25.579,91.893,
+Aizawl,Mizoram,23.728,92.718,
+Kohima,Nagaland,25.675,94.108,
+Dimapur,Nagaland,25.907,93.727,
+Bhubaneswar,Odisha,20.296,85.825,Bhubaneshwar Orissa
+Cuttack,Odisha,20.463,85.883,
+Rourkela,Odisha,22.26,84.854,
+Puri,Odisha,19.813,85.831,
+Amritsar,Punjab,31.634,74.872,
+Ludhiana,Punjab,30.901,75.857,
+Jalandhar,Punjab,31.326,75.576,
+Patiala,Punjab,30.34,76.387,
+Jaipur,Rajasthan,26.912,75.787,
+Jodhpur,Rajasthan,26.239,73.024,
+Udaipur,Rajasthan,24.585,73.712,
+Kota,Rajasthan,25.213,75.865,
+Bikaner,Rajasthan,28.022,73.312,
+Jaisalmer,Rajasthan,26.915,70.908,
+Gangtok,Sikkim,27.339,88.607,
+Chennai,Tamil Nadu,13.083,80.271,Madras
+Coimbatore,Tamil Nadu,11.017,76.956,Kovai
+Madurai,Tamil Nadu,9.925,78.12,
+Tiruchirappalli,Tamil Nadu,10.79,78.705,Trichy Tiruchi
+Salem,Tamil Nadu,11.665,78.146,
+Hyderabad,Telangana,17.385,78.487,Secunderabad
+Warangal,Telangana,17.969,79.594,
+Agartala,Tripura,23.831,91.287,
+Varanasi,Uttar Pradesh,25.318,82.974,Banaras Kashi
+Kanpur,Uttar Pradesh,26.45,80.332,
+Noida,Uttar Pradesh,28.535,77.391,
+Ghaziabad,Uttar Pradesh,28.669,77.454,
+Agra,Uttar Pradesh,27.177,78.008,
+Prayagraj,Uttar Pradesh,25.435,81.846,Allahabad
+Gorakhpur,Uttar Pradesh,26.76,83.373,
+Bareilly,Uttar Pradesh,28.367,79.43,
+Meerut,Uttar Pradesh,28.984,77.706,
+Dehradun,Uttarakhand,30.317,78.032,
+Haridwar,Uttarakhand,29.946,78.164,
+Haldwani,Uttarakhand,29.218,79.513,
+Kolkata,West Bengal,22.573,88.364,Calcutta
+Siliguri,West Bengal,26.727,88.395,
+Darjeeling,West Bengal,27.036,88.263,
+Durgapur,West Bengal,23.52,87.312,
+Sri Vijaya Puram,Andaman and Nicobar Islands,11.624,92.726,Port Blair
+Chandigarh,Chandigarh,30.733,76.779,
+Daman,Dadra and Nagar Haveli and Daman and Diu,20.397,72.833,
+Silvassa,Dadra and Nagar Haveli and Daman and Diu,20.277,73.008,
+Diu,Dadra and Nagar Haveli and Daman and Diu,20.714,70.987,
+Srinagar,Jammu and Kashmir,34.084,74.797,
+Jammu,Jammu and Kashmir,32.727,74.857,
+Leh,Ladakh,34.153,77.577,
+Kargil,Ladakh,34.554,76.134,
+Kavaratti,Lakshadweep,10.566,72.642,
+Puducherry,Puducherry,11.942,79.808,Pondicherry

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "state": "Delhi",
+    "lat": 28.627,
+    "lng": 77.209,
+    "sample": true,
+    "zones": [
+      {
+        "id": "z1",
+        "name": "AIIMS Gate 3",
+        "lat": 28.567,
+        "lng": 77.209,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z2",
+        "name": "Safdarjung Hospital gate",
+        "lat": 28.568,
+        "lng": 77.204,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z3",
+        "name": "Kashmere Gate rickshaw stand",
+        "lat": 28.668,
+        "lng": 77.228,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z4",
+        "name": "Sarai Kale Khan flyover",
+        "lat": 28.589,
+        "lng": 77.259,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z5",
+        "name": "Yamuna Pushta Rain Basera",
+        "lat": 28.663,
+        "lng": 77.24,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      },
+      {
+        "id": "z6",
+        "name": "Sarai Kale Khan Rain Basera",
+        "lat": 28.59,
+        "lng": 77.257,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      }
+    ],
+    "hubs": [
+      {
+        "id": "h1",
+        "name": "South Delhi collection hub",
+        "lat": 28.571,
+        "lng": 77.213,
+        "available_qty": 24
+      },
+      {
+        "id": "h2",
+        "name": "Central Delhi collection hub",
+        "lat": 28.645,
+        "lng": 77.224,
+        "available_qty": 18
+      }
+    ]
+  },
+  {
+    "id": "lucknow",
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "lat": 26.846,
+    "lng": 80.946,
+    "sample": true,
+    "zones": [
+      {
+        "id": "z1",
+        "name": "KGMU hospital gate",
+        "lat": 26.868,
+        "lng": 80.916,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z2",
+        "name": "Balrampur Hospital approach",
+        "lat": 26.859,
+        "lng": 80.926,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z3",
+        "name": "Charbagh rickshaw stand",
+        "lat": 26.832,
+        "lng": 80.92,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z4",
+        "name": "Nishatganj flyover",
+        "lat": 26.872,
+        "lng": 80.956,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z5",
+        "name": "Charbagh Rain Basera",
+        "lat": 26.833,
+        "lng": 80.918,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      },
+      {
+        "id": "z6",
+        "name": "Kaiserbagh Rain Basera",
+        "lat": 26.852,
+        "lng": 80.929,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      }
+    ],
+    "hubs": [
+      {
+        "id": "h1",
+        "name": "Chowk collection hub",
+        "lat": 26.867,
+        "lng": 80.91,
+        "available_qty": 24
+      },
+      {
+        "id": "h2",
+        "name": "Charbagh collection hub",
+        "lat": 26.835,
+        "lng": 80.922,
+        "available_qty": 18
+      }
+    ]
+  },
+  {
+    "id": "patna",
+    "name": "Patna",
+    "state": "Bihar",
+    "lat": 25.609,
+    "lng": 85.139,
+    "sample": true,
+    "zones": [
+      {
+        "id": "z1",
+        "name": "PMCH hospital gate",
+        "lat": 25.62,
+        "lng": 85.159,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z2",
+        "name": "NMCH hospital approach",
+        "lat": 25.598,
+        "lng": 85.195,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z3",
+        "name": "Patna Junction rickshaw stand",
+        "lat": 25.604,
+        "lng": 85.137,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z4",
+        "name": "Chiraiyatand flyover",
+        "lat": 25.599,
+        "lng": 85.144,
+        "exposure_type": "OPEN_AIR",
+        "needed_kits": 10,
+        "covered_kits": 0
+      },
+      {
+        "id": "z5",
+        "name": "Bankipore Rain Basera",
+        "lat": 25.618,
+        "lng": 85.145,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      },
+      {
+        "id": "z6",
+        "name": "Kankarbagh Rain Basera",
+        "lat": 25.59,
+        "lng": 85.158,
+        "exposure_type": "RAIN_BASERA",
+        "needed_kits": 10,
+        "covered_kits": 8
+      }
+    ],
+    "hubs": [
+      {
+        "id": "h1",
+        "name": "Bankipore collection hub",
+        "lat": 25.617,
+        "lng": 85.146,
+        "available_qty": 24
+      },
+      {
+        "id": "h2",
+        "name": "Kankarbagh collection hub",
+        "lat": 25.591,
+        "lng": 85.155,
+        "available_qty": 18
+      }
+    ]
+  }
+]
