@@ -1,4 +1,10 @@
-# Project Aanch
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="frontend/public/logo-dark.svg">
+    <img src="frontend/public/logo.svg" width="42" height="42" align="absmiddle" alt="">
+  </picture>
+  Project Aanch
+</h1>
 
 [![Verify](https://github.com/prateekg7/Project-Aanch/actions/workflows/verify.yml/badge.svg)](https://github.com/prateekg7/Project-Aanch/actions/workflows/verify.yml)
 
