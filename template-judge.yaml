@@ -1,0 +1,57 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Project Aanch isolated judge demo
+Parameters:
+  FrontendOrigin:
+    Type: String
+    AllowedPattern: 'https://[a-zA-Z0-9.-]+'
+Resources:
+  Sessions:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: session_id, AttributeType: S}
+        - {AttributeName: city, AttributeType: S}
+      KeySchema:
+        - {AttributeName: session_id, KeyType: HASH}
+        - {AttributeName: city, KeyType: RANGE}
+      TimeToLiveSpecification: {AttributeName: expires, Enabled: true}
+  DemoApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: [!Ref FrontendOrigin]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowHeaders: [content-type, x-area-id, x-demo-role, x-demo-user-id, x-judge-session]
+      DefaultRouteSettings: {ThrottlingBurstLimit: 20, ThrottlingRateLimit: 10}
+  JudgeFunction:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      CodeUri: .
+      Handler: backend.judge.handler
+      Runtime: python3.12
+      Timeout: 28
+      MemorySize: 512
+      Environment:
+        Variables:
+          ENABLE_DEMO_AUTH: 'true'
+          INDIA_DEMO: 'true'
+          LIVE_DATA: 'false'
+          JUDGE_TABLE: !Ref Sessions
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:Query]
+              Resource: !GetAtt Sessions.Arn
+      Events:
+        Requests:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref DemoApi
+            Method: ANY
+            Path: /{proxy+}
+Outputs:
+  ApiUrl:
+    Value: !Sub 'https://${DemoApi}.execute-api.${AWS::Region}.amazonaws.com'

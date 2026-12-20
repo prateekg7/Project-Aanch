@@ -67,3 +67,12 @@ Only initialization, upgrades and large operations take the city-wide fence. Jou
 
 Check for rising conflict retries on busy hubs and monitor read and write capacity. Multiple records can share a stripe. Full scans intentionally see more conflicts than exact lookups. SQLite keeps a single local revision for development.
 
+
+## Public judge demo
+
+The [demo branch](https://demo.d15vrqeui11i9.amplifyapp.com/) uses a separate [SAM template](../template-judge.yaml) and stack named `aanch-judge`. The demo uses synthetic operations and simplified training handoffs. Its function has access only to its own session table and logs. It has no production data, Cognito or notification integration.
+
+1. Build with `sam build --template-file template-judge.yaml` and deploy the built template in Mumbai under its own stack name. Set `FrontendOrigin` to the exact HTTPS demo origin without the trailing slash.
+2. For the demo frontend alone, set `VITE_API_URL` to that stack's API output, `VITE_ENABLE_DEMO_AUTH=true` and `VITE_JUDGE_MODE=true`. Omit all Cognito settings. Build and upload only to the demo branch. Keep both demo flags off for production.
+3. The production and demo hostnames are paired in [JudgeWelcome.tsx](../frontend/src/components/JudgeWelcome.tsx). Review both URLs if moving to another domain. Verify that a fresh visit prompts once and direct shelter and sign-in callback links bypass the dialog.
+4. Each tab uses a random session ID. Restarting rotates it. A city snapshot expires 24 hours after its last write and DynamoDB TTL removes expired rows asynchronously. Sample recovery and expiry run when the War Room or runner workspace requests state. Browser session IDs are for separating exercises, not for protecting personal data.

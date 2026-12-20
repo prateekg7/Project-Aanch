@@ -10,7 +10,7 @@
 
 **Winter relief across India, from a neighbour’s first report to a verified handoff.**
 
-[Open Project Aanch](https://main.d15vrqeui11i9.amplifyapp.com/) · [Impact](#impact) · [AWS services and tools](#aws-services-and-tools) · [Architecture](#architecture) · [Run locally](#run-locally) · [Load test](#what-happened-under-load) · [Field guide](deploy/OPERATIONS.md) · [Deploy on AWS](deploy/AWS.md)
+[Judge demo · no sign-in](https://demo.d15vrqeui11i9.amplifyapp.com/) · [Open Project Aanch](https://main.d15vrqeui11i9.amplifyapp.com/) · [Impact](#impact) · [AWS services and tools](#aws-services-and-tools) · [Architecture](#architecture) · [Run locally](#run-locally) · [Load test](#what-happened-under-load) · [Field guide](deploy/OPERATIONS.md) · [Deploy on AWS](deploy/AWS.md)
 
 ![Project Aanch home page with an illustrated winter scene and actions to give a kit or report a cold spot](assets/readme/home.png)
 
@@ -20,11 +20,13 @@ Aanch connects reports, verified demand, hub inventory and delivery receipts. It
 
 ## Try it in two minutes
 
-**For judges** · The public walkthrough needs no sign-in. For coordinator and runner access, use the [local exercise](deploy/OPERATIONS.md#training-exercises).
+**[Open the judge demo](https://demo.d15vrqeui11i9.amplifyapp.com/)** to explore all four roles without an account. Use fictional details only. Changes stay in your demo session. No real deliveries or emails are triggered.
 
-1. On the [home page](https://main.d15vrqeui11i9.amplifyapp.com/), open **Try a sample kit journey**. Choose a budget and simulate a donor dropping out. Run the 20-runner race to see why a single bundle needs a single owner. These exercises stay in the browser.
-2. Open **Citizen pin**, choose a city and switch the language to Hindi. Search the directory, compare a mapped place with an address-only result and download an offline referral. Please use the live reporting form only for real needs.
-3. Choose **Sign in** to give a kit or apply for a volunteer shift. The War Room appears for coordinators. To explore all roles with synthetic data, use [local training mode](#run-locally).
+1. Open **War room** in Delhi and compare the exposure of two stops. Try the fog replay or a scenario such as **Race 20 runner claims**.
+2. Select **Restart demo** to start fresh. Switch to **Be a Santa**, choose a budget and draw a kit. Explore **Volunteer runner** to plan a sample pickup.
+3. Open **Citizen pin**, switch to Hindi and search for a shelter. Download a referral to use offline.
+
+The [live site](https://main.d15vrqeui11i9.amplifyapp.com/) offers this choice on a first visit and keeps a **Judge demo** link in the footer. Live reporting is for real needs. Sign in to donate or apply for a shift. War Room access requires coordinator approval.
 
 ## Who uses Aanch?
 

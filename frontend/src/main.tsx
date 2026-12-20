@@ -1,3 +1,4 @@
+import {JudgeWelcome, JudgeLink, JudgeBanner} from './components/JudgeWelcome'
 import {install} from './services/offline'
 import {VolunteerGate} from './components/Volunteers'
 import './components/operations.css'
@@ -160,7 +161,7 @@ function App(){
    window.scrollTo({top:0,behavior:'instant'})
  }
  if(!home&&!area&&!error)return <StartupScreen/>
- return <div className="app" data-role={home?'HOME':role} data-effects={winter}><main><header className="masthead">
+ return <div className="app" data-role={home?'HOME':role} data-effects={winter}><JudgeWelcome/><JudgeBanner/><main><header className="masthead">
  <button className="masthead-brand" onClick={showHome} aria-label={tr("Home")}><BrandMark size={28}/><span>Project Aanch</span></button>
  {(demo||area?.sample)&&<small className="environment-note">{area?.sample?tr("Demo"):tr("Local access")}</small>}
  <nav className="workspaces" aria-label={tr("Workspaces")}>
@@ -196,6 +197,7 @@ function App(){
      <p>{tr("Winter relief coordination")}{area?' · '+area.name:''}</p>
    </div>
    <div className="footer-links" role="navigation" aria-label={tr("Footer workspaces")}>
+     <JudgeLink/>
      <button onClick={showHome}>{tr("Home")}</button>
      {allowed.map(item=><button key={item.role} aria-current={!home&&item.role===role?'page':undefined}
        onClick={()=>changeRole(item.role)}>{item.nav}</button>)}

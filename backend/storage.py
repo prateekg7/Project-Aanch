@@ -373,4 +373,7 @@ class DynamoStore:
 def configured_store():
     if os.environ.get('TABLE_NAME'):
         return DynamoStore(os.environ['TABLE_NAME'])
+    if os.environ.get('JUDGE_TABLE'):
+        from .judge import JudgeStore
+        return JudgeStore(os.environ['JUDGE_TABLE'])
     return SQLiteStore(os.environ.get('LOCAL_DB', '.local/dispatch.sqlite3'))

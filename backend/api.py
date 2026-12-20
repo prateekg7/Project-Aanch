@@ -42,6 +42,9 @@ def demo_enabled():
 
 def identity(context, headers, roles):
     if roles == 'CITIZEN':
+        if demo_enabled() and os.getenv('JUDGE_TABLE'):
+            from .judge import session
+            return 'CITIZEN', session.get()
         address = context['http']['sourceIp']
         salt = os.environ['PIN_SALT'].encode()
         bucket = int(time.time()) // 86400

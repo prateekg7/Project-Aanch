@@ -1,0 +1,16 @@
+.judge-welcome {
+  margin:auto; width:min(92vw,500px); max-height:90dvh; padding:clamp(20px,4vw,36px);
+  border:0; border-top:5px solid var(--red); background:var(--panel); color:var(--ink);
+  text-align:center; overscroll-behavior:contain;
+}
+.judge-welcome::backdrop {background:#041e1ace;backdrop-filter:blur(5px)}
+.judge-welcome img {margin:0 auto 12px;height:82px;object-fit:contain}
+.judge-welcome h2 {font-size:clamp(26px,4vw,35px);line-height:1.1}
+.judge-welcome p {color:var(--muted);font-size:18px;line-height:1.45;margin:16px 0 24px}
+.judge-welcome .primary,.judge-welcome .small {width:100%;text-decoration:none}
+.judge-welcome .small {margin-top:10px}
+.judge-welcome .judge-close {position:absolute;right:10px;top:10px}
+.judge-welcome .judge-note {font-size:15px;margin:20px 0 0}
+.judge-banner {display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:6px 20px;background:#104a3c;color:#fff9e8;padding:8px 4%;font-size:16px}
+.judge-banner a,.judge-banner button {color:inherit;text-decoration:underline;min-height:38px}
+.judge-banner :focus-visible {outline-color:#fff9e8}

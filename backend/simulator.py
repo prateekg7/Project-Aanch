@@ -1,6 +1,7 @@
 """Judge controls use the production commands against explicitly marked sample areas."""
 import time
 from concurrent.futures import ThreadPoolExecutor
+from contextvars import copy_context
 from uuid import uuid4
 from .areas import registry
 from .citizen import act as report
@@ -26,7 +27,8 @@ def race(area, config):
                 raise
             return 'rerouted' if error.details.get('alternative_stop') else 'declined'
     with ThreadPoolExecutor(max_workers=20) as pool:
-        results = list(pool.map(claim,range(20)))
+        tasks = [pool.submit(copy_context().run, claim, i) for i in range(20)]
+        results = [task.result() for task in tasks]
     claimed, rerouted, declined = (results.count(k) for k in ('claimed','rerouted','declined'))
     return {'claimed':claimed,'rerouted':rerouted,'declined':declined,
             'message':f'{claimed} claimed · {rerouted} offered another stop · {declined} declined.'}

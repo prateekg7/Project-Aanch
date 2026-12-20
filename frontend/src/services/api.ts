@@ -6,6 +6,18 @@ const authority=env.VITE_COGNITO_AUTHORITY?.replace(/\/$/,'')
 const domain=env.VITE_COGNITO_DOMAIN?.replace(/\/$/,'')
 const clientId=env.VITE_COGNITO_CLIENT_ID
 export const demo=env.VITE_ENABLE_DEMO_AUTH==='true'||(env.DEV&&env.VITE_ENABLE_DEMO_AUTH!=='false'&&!authority&&!domain&&!clientId)
+export const judgeMode=demo && env.VITE_JUDGE_MODE==='true'
+function judgeSession(){
+  const key='aanch-judge-session'
+  const id=crypto.randomUUID().replaceAll('-','')
+  try {
+    const saved=sessionStorage.getItem(key)
+    if(saved && /^[a-f0-9]{32}$/.test(saved))return saved
+    sessionStorage.setItem(key,id)
+  } catch { /* Use this page's in-memory ID. */ }
+  return id
+}
+const sessionId=judgeMode?judgeSession():null
 export const auth=authority&&domain&&clientId ? new UserManager({
   authority,client_id:clientId,redirect_uri:location.origin+location.pathname,
   response_type:'code',scope:'openid email',userStore:new WebStorageStateStore({store:sessionStorage}),
@@ -19,6 +31,7 @@ const base=(env.VITE_API_URL||'/api').replace(/\/$/,'')
 export function client(area:string,role:Role,token?:string):Client{
   return async <T,>(path:string,body?:object):Promise<T>=>{
     const headers:Record<string,string>={}
+    if(sessionId)headers['x-judge-session']=sessionId
     if(area)headers['x-area-id']=area
     if(body)headers['Content-Type']='application/json'
     if(path==='/volunteer'&&demo){
