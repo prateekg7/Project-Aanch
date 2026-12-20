@@ -10,7 +10,7 @@
 
 **Winter relief across India, from a neighbour’s first report to a verified handoff.**
 
-[Open Project Aanch](https://main.d15vrqeui11i9.amplifyapp.com/) · [Run locally](#run-locally) · [Architecture](#architecture) · [Load test](#what-happened-under-load) · [Field guide](deploy/OPERATIONS.md) · [Deploy on AWS](deploy/AWS.md)
+[Open Project Aanch](https://main.d15vrqeui11i9.amplifyapp.com/) · [Impact](#impact) · [AWS services and tools](#aws-services-and-tools) · [Architecture](#architecture) · [Run locally](#run-locally) · [Load test](#what-happened-under-load) · [Field guide](deploy/OPERATIONS.md) · [Deploy on AWS](deploy/AWS.md)
 
 ![Project Aanch home page with an illustrated winter scene and actions to give a kit or report a cold spot](assets/readme/home.png)
 
@@ -62,22 +62,53 @@ The operational screenshots use a simulated Delhi run. Map data © [OpenStreetMa
 
 A donor can download an impact passport and opt in to private email updates. If a pledge expires, a recovery workflow checks for a standby donor, then available hub stock. A separate **Secret Santa** circle supports invitation codes, private wishes, budgets, exclusions and a new draw after a departure. Gift exchanges do not consume relief inventory.
 
-## Coverage and impact
+## Impact
+
+When a relief team has three blankets and five requests, the closest stop may already have supplies. Aanch shows who is sleeping outdoors, how many kits are still needed and which routes may be affected by fog. Coordinators can compare that decision with a nearest-first plan before sending a volunteer.
+
+- **For people seeking shelter**, a neighbour can report a need without collecting a name or photo. A printed bilingual referral can help someone without a smartphone find the right gate and check whether it has steps.
+- **For volunteers**, a shared stock count helps avoid wasted trips. A return check-in gives the coordinator a reason to follow up if someone is overdue.
+- **For donors**, a receipt connects a contribution to a confirmed stop while keeping the recipient anonymous. If a donor drops out, a standby donor can fill the gap.
+
+**What we verified.** In a [controlled test](deploy/LOAD_TEST.md), 100 runners tried to reserve the same kit. Exactly one succeeded. In a separate simulated Delhi delivery, the citizen saw the report marked delivered and the donor received an in-app receipt.
+
+**What remains to measure.** The release check recorded zero live deliveries and zero active volunteers. As field partners join, we plan to track time from report to verification, the share of outdoor requests fulfilled and overdue volunteer returns.
+
+## Coverage and data sources
 
 | Measure | What the number means |
 | --- | --- |
 | 112 cities across 28 states and 8 union territories | City centres in the registry. The release check returned 112 forecast rows with visibility. Coverage does not imply an operating hub in every city. |
 | 1,664 directory listings | The bundled snapshot combines 1,345 government records and 319 additional OpenStreetMap listings after linked entries are excluded. These include NGO offices and specialist facilities. |
 | 186 government records with coordinates | The remaining 1,159 government records stay searchable by address. An approximate city centre never becomes a shelter pin. |
-| Kits delivered and active volunteers | The live counters use confirmed stops and open routes. At release verification both were zero. **Impact preview** labels sample figures. Choose **Show live counts** for operational totals. |
+| Kits delivered and active volunteers | The live counters use confirmed stops and open routes. **Impact preview** labels sample figures. Choose **Show live counts** for operational totals. |
 
-A public shelter is separate from a verified collection hub. Only registered hubs supply dispatch inventory. Useful field outcomes to measure as partners join include time from report to verification, unmet kits by exposure, completed deliveries and overdue returns.
+A public shelter is separate from a verified collection hub. Only registered hubs supply dispatch inventory.
 
 **Data sources.** The [field guide](deploy/OPERATIONS.md#community-directory) documents DAY-NULM, Delhi DUSIB, Greater Chennai Corporation, OpenStreetMap, deduplication and coordinate review. Open-Meteo supplies forecasts and CAMS estimates. Optional OpenAQ observations contribute a distance- and age-weighted PM2.5 sub-index. This is not an official multi-pollutant AQI. See [provider terms and limitations](deploy/OPERATIONS.md#environmental-data).
 
+## AWS services and tools
+
+The [deployment template](template.yaml) defines the backend in Mumbai (`ap-south-1`). The [AWS guide](deploy/AWS.md) covers hosting, configuration and monitoring.
+
+| Service or tool | How Project Aanch uses it |
+| --- | --- |
+| AWS Amplify Hosting | Serves the React web app, including the public shelter directory and offline app shell. |
+| Amazon Cognito | Manages sign-in, email verification and role groups for restricted workspaces such as the War Room. |
+| Amazon API Gateway | Routes browser requests to the backend and checks sign-in tokens on protected routes. |
+| AWS Lambda | Scores relief needs, checks volunteer eligibility, handles kit claims and processes delivery confirmations. |
+| Amazon DynamoDB and DynamoDB Streams | Stores reports, stock and routes. Conditional writes prevent double booking. Streams trigger processing when a pledge expires or a receipt is due. |
+| Amazon EventBridge | Schedules expiry checks every minute, active-city weather checks every 30 minutes and national forecasts hourly. |
+| AWS Step Functions | Runs the [recovery workflow](statemachine/dropout_fallback.asl.json) that tries standby donors before reserving hub stock. It also coordinates receipt notifications. |
+| Amazon SNS | Sends delivery receipts and fog alerts to users who confirm their email subscriptions. |
+| Amazon SQS | Collects failure details when the stream processor exhausts its retries so operators can investigate. |
+| AWS IAM and AWS Secrets Manager | IAM limits what each function can access. Secrets Manager generates the private value used to derive anonymous reporter identifiers. |
+| Amazon CloudWatch | Provides logs and metrics for investigating failed requests and throttling, including during the load test. |
+| AWS SAM and AWS CloudFormation | Package and provision the backend from the same template for production and isolated test stacks. |
+
 ## Architecture
 
-The hosted app runs in Mumbai (`ap-south-1`). Amplify serves the React application. The API and workers share the same Python domain logic.
+The API and background workers share the same Python domain logic. The diagram follows a request from the browser through storage, recovery and notification.
 
 ```mermaid
 flowchart TD
@@ -101,7 +132,6 @@ flowchart TD
 
 - **Permissions.** API Gateway verifies tokens on protected routes. Lambda checks role and city eligibility. Verified sign-in alone does not grant coordinator privileges.
 - **Stock correctness.** DynamoDB checks versions for the records an operation reads and changes. Independent updates can commit concurrently. A conflicting claim needs fresh inventory. Large writes use a resumable journal and a city-wide fence during recovery.
-- **Background work.** EventBridge schedules expiry sweeps every minute, active-city telemetry every 30 minutes and national forecasts hourly. Streams start recovery and receipt workflows. Users must confirm SNS email subscriptions.
 - **Offline boundary.** The service worker caches the public app shell. IndexedDB holds explicitly queued anonymous reports. The client uses stable request IDs for retries. The API never accepts a browser-selected role in production.
 
 ## Repository map
