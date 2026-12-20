@@ -1,0 +1,15 @@
+{
+  "name": "SheetLahar — Night Shift",
+  "id": "1585632926713287127",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

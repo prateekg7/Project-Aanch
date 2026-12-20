@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Option B — Hearth Doorway">
+  <title>Hearth Doorway</title>
+  <rect width="256" height="256" rx="56" fill="#081d1b"/>
+  <!-- Fog lines beneath the house -->
+  <g stroke="#86e4b5" stroke-width="7" stroke-linecap="round" opacity="0.6">
+    <line x1="58" y1="206" x2="108" y2="206"/>
+    <line x1="122" y1="206" x2="198" y2="206"/>
+  </g>
+  <!-- Warm glow halo behind open doorway -->
+  <circle cx="128" cy="148" r="44" fill="#ff5263" opacity="0.22"/>
+  <!-- Solid cream house body with pitched roof + full walls -->
+  <path fill="#fff5dc" d="M128 46L50 112h20v74h116v-74h20L128 46Z"/>
+  <!-- Arched open doorway -->
+  <path fill="#081d1b" d="M104 186v-38a24 24 0 0 1 48 0v38h-48Z"/>
+  <!-- Warm lantern flame / beacon inside open door -->
+  <circle cx="128" cy="152" r="11" fill="#ff5263"/>
+  <!-- Tiny mint roofline accent -->
+  <path fill="none" stroke="#86e4b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M62 104l66-56 66 56"/>
+</svg>

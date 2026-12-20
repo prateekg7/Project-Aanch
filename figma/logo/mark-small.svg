@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Compact Warmth Pin icon for small sizes">
+  <title>Kambal Pin — Open House (Optical Small 16–40px)</title>
+  <!-- High-contrast rounded container -->
+  <rect width="256" height="256" rx="64" fill="#081d1b"/>
+
+  <!-- Bolder, slightly larger location pin silhouette -->
+  <path fill="#fff5dc" d="M128 24c-43.08 0-78 34.92-78 78 0 49.4 57.6 91.4 72.4 101.4a9.8 9.8 0 0 0 11.2 0C148.4 193.4 206 151.4 206 102c0-43.08-34.92-78-78-78Z"/>
+
+  <!-- Larger negative-space cavity so interior stays crisp at 16px -->
+  <path fill="#081d1b" d="M128 48c-29.82 0-54 24.18-54 54 0 33.4 35.6 63.4 49.1 72.8a8.6 8.6 0 0 0 9.8 0C146.4 165.4 182 135.4 182 102c0-29.82-24.18-54-54-54Z"/>
+
+  <!-- Bold open-bottom house (roof + side walls, NO floor, NO fine spark) -->
+  <path fill="none" stroke="#86e4b5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M88 106l40-32 40 32"/>
+  <path fill="none" stroke="#86e4b5" stroke-width="17" stroke-linecap="round" d="M98 101v33M158 101v33"/>
+
+  <!-- Single bold warmth beacon dot -->
+  <circle cx="128" cy="122" r="14" fill="#ff5263"/>
+
+  <!-- Simplified bold kambal wrap (no dashed stitch so edges stay razor-sharp at 16px) -->
+  <path fill="#cf3348" d="M48 122c2 48 36 90 80 108 25-10 49-28 65-51-34 18-91 12-124-33-6-10-14-19-21-24Z"/>
+  <path fill="#ff5263" d="M208 122c-2 48-36 90-80 108-27-12-52-30-68-54 35 19 95 14 126-30 7-9 15-19 22-24Z"/>
+</svg>

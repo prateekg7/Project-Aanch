@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Option C — Blanket Cap">
+  <title>Blanket Cap</title>
+  <rect width="256" height="256" rx="56" fill="#081d1b"/>
+  <!-- Cozy folded blanket base (rounded square) -->
+  <rect x="58" y="114" width="140" height="84" rx="22" fill="#86e4b5"/>
+  <!-- Subtle horizontal blanket fold stitch -->
+  <line x1="78" y1="156" x2="178" y2="156" stroke="#081d1b" stroke-width="8" stroke-linecap="round" opacity="0.32"/>
+  <!-- Minimal triangular Santa cap / roof resting snugly on the blanket -->
+  <path fill="#fff5dc" d="M56 126C68 78 112 48 166 56l26 70H56Z"/>
+  <!-- White cuff brim separating cap & blanket -->
+  <rect x="48" y="112" width="160" height="26" rx="13" fill="#fff5dc"/>
+  <!-- Crimson pom-pom beacon -->
+  <circle cx="182" cy="64" r="18" fill="#ff5263"/>
+  <!-- Crisp location pin dot inside the blanket -->
+  <circle cx="128" cy="176" r="10" fill="#081d1b"/>
+</svg>

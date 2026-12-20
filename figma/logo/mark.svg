@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Warmth Pin wrapped in a kambal with open-wall shelter">
+  <title>Kambal Pin — Open House (Hero)</title>
+  <!-- Night pine rounded container -->
+  <rect width="256" height="256" rx="58" fill="#081d1b"/>
+
+  <!-- Location pin silhouette (warm lantern cream) -->
+  <path fill="#fff5dc" d="M128 26c-40.87 0-74 33.13-74 74 0 47.6 55.6 88.2 69.2 97.6a8.4 8.4 0 0 0 9.6 0C146.4 188.2 202 147.6 202 100c0-40.87-33.13-74-74-74Z"/>
+
+  <!-- Clean pine negative-space interior -->
+  <path fill="#081d1b" d="M128 48c-28.72 0-52 23.28-52 52 0 32.4 34.4 61.8 47.4 71a7.8 7.8 0 0 0 9.2 0C145.6 161.8 180 132.4 180 100c0-28.72-23.28-52-52-52Z"/>
+
+  <!-- Open-bottom house inside pin (roof + walls, NO floor) -->
+  <path fill="none" stroke="#86e4b5" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" d="M88 106l40-32 40 32"/>
+  <path fill="none" stroke="#86e4b5" stroke-width="14" stroke-linecap="round" d="M99 101v33M157 101v33"/>
+
+  <!-- Minimal warmth hearth spark (centered cleanly inside open walls) -->
+  <g stroke="#fff5dc" stroke-width="7.5" stroke-linecap="round" transform="translate(128 121)">
+    <line x1="0" y1="-15" x2="0" y2="15"/>
+    <line x1="-15" y1="0" x2="15" y2="0"/>
+  </g>
+  <circle cx="128" cy="121" r="8.5" fill="#ff5263"/>
+
+  <!-- Kambal (folded winter blanket) wrapped around the lower pin -->
+  <!-- Left under-fold -->
+  <path fill="#cf3348" d="M52 122c2 46 34 86 76 103 24-10 47-27 62-49-32 16-86 11-118-32-6-9-13-18-20-22Z"/>
+  <!-- Right front-wrap fold -->
+  <path fill="#ff5263" d="M204 122c-2 46-34 86-76 103-26-11-50-29-65-52 34 19 92 14 121-29 6-9 13-18 20-22Z"/>
+  <!-- Subtle blanket hem stitch -->
+  <path fill="none" stroke="#fff5dc" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 18" opacity="0.88" d="M78 184c26 17 70 16 100-14"/>
+</svg>

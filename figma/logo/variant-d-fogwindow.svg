@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Option D — Fog Window">
+  <title>Fog Window</title>
+  <rect width="256" height="256" rx="56" fill="#081d1b"/>
+  <!-- Outer circular winter lens -->
+  <circle cx="128" cy="128" r="88" fill="none" stroke="#fff5dc" stroke-width="10"/>
+  <!-- Complete house rising cleanly above fog lines -->
+  <path fill="none" stroke="#86e4b5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M76 112l52-42 52 42"/>
+  <path fill="none" stroke="#86e4b5" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" d="M88 106v44h80v-44"/>
+  <!-- Crimson hearth window inside the house -->
+  <rect x="114" y="116" width="28" height="24" rx="6" fill="#ff5263"/>
+  <!-- Three crisp fog-bank horizon bars below the house -->
+  <g stroke="#fff5dc" stroke-width="9" stroke-linecap="round">
+    <line x1="68" y1="158" x2="188" y2="158"/>
+    <line x1="84" y1="178" x2="172" y2="178" opacity="0.72"/>
+    <line x1="106" y1="196" x2="150" y2="196" opacity="0.48"/>
+  </g>
+</svg>
