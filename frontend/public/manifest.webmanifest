@@ -1,0 +1,12 @@
+{
+  "name":"Project Aanch",
+  "short_name":"Aanch",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#081d1b",
+  "theme_color":"#081d1b",
+  "icons":[
+    {"src":"/logo-small.svg","sizes":"16x16 32x32 48x48","type":"image/svg+xml","purpose":"any"},
+    {"src":"/logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

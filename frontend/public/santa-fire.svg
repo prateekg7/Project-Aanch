@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 176" fill="none">
+  <title>Santa warming his mittens beside a campfire</title>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#ffcd61" stop-opacity=".68"/><stop offset="1" stop-color="#fd6330" stop-opacity="0"/></radialGradient>
+    <linearGradient id="coat" x2="1" y2=".5"><stop stop-color="#ff7960"/><stop offset=".48" stop-color="#dc3548"/><stop offset="1" stop-color="#961d3a"/></linearGradient>
+    <linearGradient id="fur" x2="1" y2="1"><stop stop-color="#fff9de"/><stop offset="1" stop-color="#cbdde4"/></linearGradient>
+    <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffdb5d"/><stop offset="1" stop-color="#ed422b"/></linearGradient>
+    <style>
+      .flame{transform-origin:66px 144px;animation:flicker 1.45s ease-in-out infinite alternate}
+      .embers{animation:rise 2.5s ease-out infinite}
+      @keyframes flicker{0%,70%{transform:scale(.98,1) skewX(-1deg)}38%,100%{transform:scale(1.05,.89) skewX(4deg)}}
+      @keyframes rise{0%{opacity:0;transform:translate(0,12px)}35%{opacity:1}100%{opacity:0;transform:translate(6px,-16px)}}
+      @media(prefers-reduced-motion:reduce){.flame,.embers{animation:none}}
+    </style>
+  </defs>
+  <ellipse cx="67" cy="111" rx="69" ry="65" fill="url(#glow)"/>
+  <path d="M7 157Q23 144 54 148Q100 139 128 147Q158 138 192 146Q240 141 254 159Q217 172 124 168Q27 171 7 157" fill="#d4e5eb"/>
+  <path d="M9 157Q36 143 81 150L137 151Q177 143 228 150Q196 160 148 158Q76 164 9 157" fill="#fff9ef"/>
+  <ellipse cx="174" cy="153" rx="55" ry="7" fill="#8aafbf" opacity=".45"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Pine stump and bark -->
+    <path d="M174 112L177 151Q201 160 224 150L226 111Z" fill="#663c32" stroke="#35292b" stroke-width="3"/>
+    <path d="M191 121L194 150M215 119L212 143M202 130V151" stroke="#40282a" stroke-width="5"/>
+    <ellipse cx="201" cy="112" rx="26" ry="8" fill="#ce9264"/>
+    <!-- Bent legs, felt boots and white cuffs -->
+    <path d="M180 104L133 100Q122 101 122 116L117 136L142 139L148 122L181 128Z" fill="#772039" stroke="#512034" stroke-width="3"/>
+    <path d="M119 130Q111 138 102 139Q93 144 99 151L137 152L139 131Z" fill="#212b33"/>
+    <path d="M183 98Q157 91 149 107L139 134L165 140L173 121Q191 124 203 111Z" fill="url(#coat)" stroke="#801c34" stroke-width="3"/>
+    <path d="M142 132Q134 143 121 144Q112 152 121 156H159L162 134Z" fill="#28353c" stroke="#16232a" stroke-width="3"/>
+    <path d="M141 129L164 135M120 128L133 130" stroke="url(#fur)" stroke-width="10"/>
+    <!-- Coat and belt -->
+    <path d="M159 59Q185 47 203 68Q218 86 215 114Q190 125 161 109Q148 90 159 59" fill="url(#coat)" stroke="#782039" stroke-width="3"/>
+    <path d="M168 98Q193 108 213 98" stroke="#35242e" stroke-width="10"/>
+    <path d="M173 96L184 99L182 108L171 105Z" stroke="#f6c763" stroke-width="3"/>
+    <path d="M166 111Q187 122 215 113" stroke="url(#fur)" stroke-width="9"/>
+    <!-- Face, beard and cap -->
+    <path d="M147 41Q135 47 136 61Q137 75 151 87Q176 94 189 63Q200 45 180 35Z" fill="url(#fur)"/>
+    <path d="M146 42Q140 48 142 58Q145 68 160 65Q173 63 174 45Z" fill="#ffc498"/>
+    <circle cx="167" cy="57" r="5" fill="#f59074"/>
+    <path d="M149 52Q152 55 155 52M159 51Q162 54 165 51" stroke="#51322c" stroke-width="2.3"/>
+    <path d="M140 58Q132 66 138 79Q140 91 156 94Q179 89 179 59Q167 69 155 62Z" fill="url(#fur)"/>
+    <path d="M146 66Q151 72 156 66" stroke="#8d3d38" stroke-width="3"/>
+    <path d="M150 60Q144 58 136 64Q145 69 151 63Q158 69 166 64Q157 57 150 60" fill="#fffdf4"/>
+    <ellipse cx="149" cy="59" rx="6" ry="4.5" fill="#ef8367"/>
+    <path d="M139 42Q143 13 166 12Q198 9 213 45L206 49Q196 34 186 36L185 49Z" fill="url(#coat)" stroke="#8f2637" stroke-width="2"/>
+    <path d="M141 42Q161 34 185 46" stroke="url(#fur)" stroke-width="12"/>
+    <circle cx="212" cy="49" r="9" fill="url(#fur)"/>
+    <!-- Mittens stretched toward the fire -->
+    <path d="M189 75Q173 105 140 91" stroke="#862039" stroke-width="23"/>
+    <path d="M188 74Q172 102 140 89" stroke="#e33b4c" stroke-width="17"/>
+    <path d="M135 84Q116 71 113 78Q111 82 118 88Q106 85 105 92Q115 104 135 98Z" fill="#195b45" stroke="#123c32" stroke-width="2"/>
+    <path d="M138 82L133 99" stroke="#fff2db" stroke-width="9"/>
+    <!-- Crossed logs -->
+    <path d="M40 142L88 155M91 141L42 155" stroke="#583129" stroke-width="12"/>
+    <path d="M91 139L42 153" stroke="#995139" stroke-width="5"/>
+    <circle cx="42" cy="155" r="5" fill="#dfa374"/><circle cx="88" cy="155" r="5" fill="#d28d5d"/>
+    <g class="flame">
+      <path d="M66 147Q36 144 43 113Q47 120 52 120Q47 104 64 81Q60 97 74 104Q82 110 78 121Q86 117 87 107Q102 141 66 147" fill="url(#fire)"/>
+      <path d="M65 146Q45 142 55 121L60 128Q68 118 65 108Q89 134 65 146" fill="#ffdf68"/>
+      <path d="M66 145Q57 142 67 129Q77 142 66 145" fill="#fff7cf"/>
+    </g>
+    <g class="embers" fill="#ffc35f"><circle cx="47" cy="88" r="2"/><circle cx="80" cy="78" r="2.4"/><circle cx="69" cy="64" r="1.7"/><circle cx="94" cy="97" r="1.6"/></g>
+  </g>
+</svg>
