@@ -1,0 +1,366 @@
+[
+  {
+    "osm": "way/34097016",
+    "name": "Communicable Diseases Hospital",
+    "members": [
+      {
+        "id": "gcc/8",
+        "address": "C.D.Hospital Compound, 187, TH Road, Chennai - 81",
+        "category": "Girls"
+      },
+      {
+        "id": "gcc/9",
+        "address": "C.D.Hospital Compound, 187, TH Road, Chennai - 81",
+        "category": "Men with Psycho Social Needs"
+      },
+      {
+        "id": "gcc/10",
+        "address": "CDH Hospital, Tondiarpet,Ch -81",
+        "category": "Women with Psycho Social Need"
+      },
+      {
+        "id": "gcc/11",
+        "address": "CDH Hospital, Tondiarpet,Ch -81",
+        "category": "Men with Psycho Social Needs"
+      }
+    ],
+    "boundary": [
+      [
+        13.130072,
+        80.2927358
+      ],
+      [
+        13.1298169,
+        80.2942918
+      ],
+      [
+        13.1273607,
+        80.2936487
+      ],
+      [
+        13.1276951,
+        80.2926359
+      ],
+      [
+        13.1279485,
+        80.2907494
+      ],
+      [
+        13.1281962,
+        80.2907687
+      ],
+      [
+        13.1288653,
+        80.2910523
+      ],
+      [
+        13.1286981,
+        80.2916574
+      ],
+      [
+        13.128999,
+        80.2917604
+      ],
+      [
+        13.1288653,
+        80.2924213
+      ],
+      [
+        13.130072,
+        80.2927358
+      ]
+    ]
+  },
+  {
+    "osm": "way/178747899",
+    "name": "Government RSRM Lying-In Hospital",
+    "members": [
+      {
+        "id": "gcc/14",
+        "address": "RSRM Hospital,Cemetery Road, Royapuram, Ch-13",
+        "category": "Special Shelter Men"
+      },
+      {
+        "id": "gcc/15",
+        "address": "RSRM Hospital, Cemetery Road, Royapuram, Ch-13",
+        "category": "Special Shelter Women"
+      }
+    ],
+    "boundary": [
+      [
+        13.1087512,
+        80.2878109
+      ],
+      [
+        13.1095967,
+        80.2880658
+      ],
+      [
+        13.1098281,
+        80.2881689
+      ],
+      [
+        13.1094646,
+        80.2894188
+      ],
+      [
+        13.1091814,
+        80.289358
+      ],
+      [
+        13.1091307,
+        80.2896271
+      ],
+      [
+        13.1083065,
+        80.2895316
+      ],
+      [
+        13.1087512,
+        80.2878109
+      ]
+    ]
+  },
+  {
+    "osm": "way/27618339",
+    "name": "Rajiv Gandhi Government General Hospital",
+    "members": [
+      {
+        "id": "gcc/17",
+        "address": "Rajiv Gandhi General Hospital, Park Town, Ch",
+        "category": "Special Shelter Women"
+      },
+      {
+        "id": "gcc/18",
+        "address": "Rajiv Gandhi General Hospital, Park Town, Ch",
+        "category": "Special Shelter Men"
+      }
+    ],
+    "boundary": [
+      [
+        13.0799587,
+        80.2788347
+      ],
+      [
+        13.0797927,
+        80.2764642
+      ],
+      [
+        13.07981,
+        80.2761253
+      ],
+      [
+        13.0798355,
+        80.2759068
+      ],
+      [
+        13.0799018,
+        80.2759178
+      ],
+      [
+        13.0799127,
+        80.2758597
+      ],
+      [
+        13.0799395,
+        80.2757167
+      ],
+      [
+        13.0799458,
+        80.2756832
+      ],
+      [
+        13.0799558,
+        80.2755195
+      ],
+      [
+        13.0799752,
+        80.2754546
+      ],
+      [
+        13.081213,
+        80.275328
+      ],
+      [
+        13.0813463,
+        80.2753964
+      ],
+      [
+        13.0814678,
+        80.2755452
+      ],
+      [
+        13.0815346,
+        80.276002
+      ],
+      [
+        13.0816816,
+        80.2763168
+      ],
+      [
+        13.0818852,
+        80.2780073
+      ],
+      [
+        13.0819126,
+        80.2781363
+      ],
+      [
+        13.0820017,
+        80.2791442
+      ],
+      [
+        13.0814117,
+        80.2791987
+      ],
+      [
+        13.0800024,
+        80.2793287
+      ],
+      [
+        13.0799587,
+        80.2788347
+      ]
+    ]
+  },
+  {
+    "osm": "way/1410036059",
+    "name": "Govt. Kilpauk Hospital",
+    "members": [
+      {
+        "id": "gcc/29",
+        "address": "Kilpauk Medical College hospital campus, Ch",
+        "category": "Special Shelter Women"
+      },
+      {
+        "id": "gcc/30",
+        "address": "Kilpauk Medical College hospital campus, Ch",
+        "category": "Special Shelter Men"
+      }
+    ],
+    "boundary": [
+      [
+        13.0772996,
+        80.2413744
+      ],
+      [
+        13.0772153,
+        80.2413777
+      ],
+      [
+        13.0766668,
+        80.2414313
+      ],
+      [
+        13.0766355,
+        80.2417103
+      ],
+      [
+        13.0755512,
+        80.2415332
+      ],
+      [
+        13.0754759,
+        80.2424782
+      ],
+      [
+        13.0758856,
+        80.2425069
+      ],
+      [
+        13.075849,
+        80.2432686
+      ],
+      [
+        13.0757916,
+        80.2434644
+      ],
+      [
+        13.0757861,
+        80.2436501
+      ],
+      [
+        13.0765243,
+        80.2436968
+      ],
+      [
+        13.0766022,
+        80.2440567
+      ],
+      [
+        13.0768398,
+        80.2440987
+      ],
+      [
+        13.0768015,
+        80.2446134
+      ],
+      [
+        13.0778029,
+        80.2446565
+      ],
+      [
+        13.0775767,
+        80.2429747
+      ],
+      [
+        13.0772996,
+        80.2413744
+      ]
+    ]
+  },
+  {
+    "osm": "way/211423281",
+    "name": "Kasturibai Gandhi Hospital",
+    "members": [
+      {
+        "id": "gcc/34",
+        "address": "Government Kasturba Gandhi Hospital for Women and Children, Victoria Hostel Road, Chepauk,Ch -05",
+        "category": "Special Shelter Men"
+      },
+      {
+        "id": "gcc/35",
+        "address": "Government Kasturba Gandhi Hospital for Women and Children, Victoria Hostel Road, Chepauk, Ch -05",
+        "category": "Special Shelter Women"
+      }
+    ],
+    "boundary": [
+      [
+        13.0607312,
+        80.2777949
+      ],
+      [
+        13.0604232,
+        80.2794647
+      ],
+      [
+        13.060007,
+        80.2790826
+      ],
+      [
+        13.0598547,
+        80.2790179
+      ],
+      [
+        13.0580793,
+        80.2787914
+      ],
+      [
+        13.0582631,
+        80.2774649
+      ],
+      [
+        13.0583367,
+        80.2773894
+      ],
+      [
+        13.0584627,
+        80.2773894
+      ],
+      [
+        13.0607312,
+        80.2777949
+      ]
+    ]
+  }
+]

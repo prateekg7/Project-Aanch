@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<style>@media (prefers-reduced-motion:no-preference){
+.bow {transform-origin:183px 76px;animation:unfold 3.6s ease-in-out infinite}
+.spark {animation:twinkle 1.7s ease-in-out infinite alternate}
+@keyframes unfold{40%,100%{transform:none}50%{transform:scale(1.07,.85)}60%{transform:scale(.96,1.08)}}
+@keyframes twinkle{to{opacity:.15}}
+}</style>
+<g stroke="#101715" stroke-width="3" stroke-linejoin="round">
+<path fill="#aa2840" d="M49 89L182 47 316 83 181 135Z"/>
+<path fill="#ee495d" d="M49 89L181 135V222L49 174Z"/>
+<path fill="#8c2333" d="M181 135L316 83V171L181 222Z"/>
+<path fill="#f5eeda" d="M101 106L230 59 253 66 126 115V202L101 193Z"/>
+<path fill="#c6d8c2" d="M108 70L134 61 268 102V189L243 199V111Z"/>
+<path fill="#f7f0df" d="M45 80L182 33 321 75 181 127Z"/>
+<path fill="#23674e" d="M45 80L181 127V149L45 101Z"/>
+<path fill="#144333" d="M181 127L321 75V97L181 149Z"/>
+<path fill="#f7f0df" d="M98 98L233 48 259 56 125 108V130L98 120Z"/>
+<path fill="#c8dac9" d="M104 60L132 50 270 94V116L243 126V104Z"/>
+<g class="bow"><path fill="#f34a5f" d="M184 75C121 79 92 26 127 15 156 6 176 35 184 75M184 75C200 15 254 6 259 33 263 58 220 73 184 75"/>
+<path fill="#902338" d="M172 66Q116 53 130 30Q149 20 172 66M195 66Q227 23 243 36Q250 51 195 66"/>
+<path fill="#f6dcae" d="M174 62L191 61 198 77 179 85 167 75Z"/>
+</g><path fill="#faf1de" d="M213 115L257 143 236 176 194 149 195 126Z"/>
+<path d="M202 132L180 80M212 141L239 158M214 149L231 160" fill="none"/>
+</g>
+<path d="M60 140L90 151M60 149L83 157M60 158L90 169M282 125L307 115M282 133L307 123M282 141L307 131" stroke="#fff0da" stroke-width="2"/>
+<path d="M33 24V52M19 38H47M310 16V48M294 32H326M339 145V165M329 155H349" class="spark" stroke="#48ba8b" stroke-width="3"/>
+</svg>

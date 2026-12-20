@@ -1,0 +1,2887 @@
+{
+  "source": "© OpenStreetMap contributors",
+  "license": "https://www.openstreetmap.org/copyright",
+  "timestamp": "2026-12-20T05:37:52Z",
+  "places": [
+    {
+      "id": "node/573421153",
+      "name": "Janaagraha",
+      "kind": "ngo",
+      "lat": 12.9852385,
+      "lng": 77.5967481,
+      "address": "Cunningham Road, Vasanth Nagar, Bangalore",
+      "hours": ""
+    },
+    {
+      "id": "node/1065824760",
+      "name": "People's Action for Development (PAD)",
+      "kind": "ngo",
+      "lat": 9.0833761,
+      "lng": 78.3574136,
+      "address": "Vembar",
+      "hours": ""
+    },
+    {
+      "id": "node/1227379346",
+      "name": "Tibetan Youth Congress",
+      "kind": "ngo",
+      "lat": 32.2389354,
+      "lng": 76.3245748,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/1492185606",
+      "name": "Assocham",
+      "kind": "ngo",
+      "lat": 12.9640245,
+      "lng": 77.640748,
+      "address": "1st Cross, Domlur Service Road, Doopanhalli, HAL 2nd Stage, Indiranagar",
+      "hours": ""
+    },
+    {
+      "id": "node/1968359927",
+      "name": "Centre for Internet and Society",
+      "kind": "ngo",
+      "lat": 28.5508,
+      "lng": 77.2060103,
+      "address": "New Delhi",
+      "hours": ""
+    },
+    {
+      "id": "node/1990726913",
+      "name": "Krishnamurthi Foundation of India",
+      "kind": "ngo",
+      "lat": 13.0191213,
+      "lng": 80.2569717,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2018319224",
+      "name": "Y.M.C Palackattumala",
+      "kind": "ngo",
+      "lat": 9.7449299,
+      "lng": 76.6293678,
+      "address": "Palackattumala, Kottayam District",
+      "hours": "18:30 - 20:30"
+    },
+    {
+      "id": "node/2116527099",
+      "name": "Rotary Club",
+      "kind": "ngo",
+      "lat": 12.9742636,
+      "lng": 77.5992958,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2304523794",
+      "name": "Alternative Law Forum",
+      "kind": "ngo",
+      "lat": 12.9808553,
+      "lng": 77.6019476,
+      "address": "Infantry Road",
+      "hours": ""
+    },
+    {
+      "id": "node/2345159933",
+      "name": "Kalike",
+      "kind": "ngo",
+      "lat": 16.7601367,
+      "lng": 77.1329612,
+      "address": "Balaji Temple Road, Yadgir",
+      "hours": "Mo-Sa 10:00-18:00"
+    },
+    {
+      "id": "node/2360192423",
+      "name": "IT for change",
+      "kind": "ngo",
+      "lat": 12.92764,
+      "lng": 77.590219,
+      "address": "31st \"B\" Cross Road, Jayanagar 4th T Block, Bangalore, Bengaluru Urban",
+      "hours": ""
+    },
+    {
+      "id": "node/2377319203",
+      "name": "Khushi Charity Society",
+      "kind": "ngo",
+      "lat": 30.1131469,
+      "lng": 78.3069371,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2384936046",
+      "name": "SAMUHA organisation",
+      "kind": "ngo",
+      "lat": 15.5557892,
+      "lng": 76.4136529,
+      "address": "kanakagiri",
+      "hours": ""
+    },
+    {
+      "id": "node/2399776563",
+      "name": "Jagori Grameen",
+      "kind": "ngo",
+      "lat": 32.1981925,
+      "lng": 76.3684585,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2414094392",
+      "name": "Azim Premji Foundation",
+      "kind": "ngo",
+      "lat": 12.9157954,
+      "lng": 77.6852217,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2564422075",
+      "name": "Friends of Vrindavan",
+      "kind": "ngo",
+      "lat": 27.5742253,
+      "lng": 77.694804,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/2641834219",
+      "name": "CSTEP",
+      "kind": "ngo",
+      "lat": 13.0484114,
+      "lng": 77.5796283,
+      "address": "10th Cross, Bangalore",
+      "hours": ""
+    },
+    {
+      "id": "node/2952263540",
+      "name": "Dhan Foundation",
+      "kind": "ngo",
+      "lat": 16.7517832,
+      "lng": 77.1294962,
+      "address": "Yadgir",
+      "hours": ""
+    },
+    {
+      "id": "node/2956828447",
+      "name": "Ashoka Innovators For The Public",
+      "kind": "ngo",
+      "lat": 12.9592401,
+      "lng": 77.6356973,
+      "address": "Bangalore",
+      "hours": "09:00-18:00"
+    },
+    {
+      "id": "node/2975331589",
+      "name": "Kalike",
+      "kind": "ngo",
+      "lat": 12.9697385,
+      "lng": 77.536211,
+      "address": "18th Main, Bangalore",
+      "hours": "09:00-17:00"
+    },
+    {
+      "id": "node/3080665938",
+      "name": "E4D Banjarapalya Centre;E4D banjarapalya",
+      "kind": "ngo",
+      "lat": 12.8318108,
+      "lng": 77.4853264,
+      "address": "Bangalore",
+      "hours": ""
+    },
+    {
+      "id": "node/3253165488",
+      "name": "Indian Res Cross Society",
+      "kind": "ngo",
+      "lat": 15.3970213,
+      "lng": 73.8112266,
+      "address": "Marmugao, Vasco",
+      "hours": ""
+    },
+    {
+      "id": "node/3320550355",
+      "name": "Gratitude Heritage",
+      "kind": "ngo",
+      "lat": 11.9270148,
+      "lng": 79.8331319,
+      "address": "Rue Romain Rolland, Puducherry",
+      "hours": ""
+    },
+    {
+      "id": "node/3374353238",
+      "name": "Training Centre",
+      "kind": "ngo",
+      "lat": 16.7367827,
+      "lng": 76.7454551,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/3387524693",
+      "name": "Auroville Bamboo Centre",
+      "kind": "ngo",
+      "lat": 12.0130724,
+      "lng": 79.8011802,
+      "address": "Kottakarai, Auroville",
+      "hours": ""
+    },
+    {
+      "id": "node/3426275261",
+      "name": "Akshara Foundation",
+      "kind": "ngo",
+      "lat": 13.0100716,
+      "lng": 77.6571211,
+      "address": "OMBR, Bangalore",
+      "hours": ""
+    },
+    {
+      "id": "node/3426275262",
+      "name": "Pratham Books",
+      "kind": "ngo",
+      "lat": 13.0101493,
+      "lng": 77.6571308,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/3726039619",
+      "name": "Asha Foundation Trust",
+      "kind": "ngo",
+      "lat": 12.9694953,
+      "lng": 77.6416662,
+      "address": "100 Feet Road",
+      "hours": ""
+    },
+    {
+      "id": "node/3805428941",
+      "name": "ActionAid",
+      "kind": "ngo",
+      "lat": 12.9701863,
+      "lng": 77.6167093,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/3900899891",
+      "name": "Panchabhuta Conservation Foundation",
+      "kind": "ngo",
+      "lat": 14.5017855,
+      "lng": 74.3594937,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/3939045870",
+      "name": "Intach Heritage Centre",
+      "kind": "ngo",
+      "lat": 11.9384038,
+      "lng": 79.8301929,
+      "address": "Rue Aurobindo, Puducherry",
+      "hours": ""
+    },
+    {
+      "id": "node/3939266752",
+      "name": "CIRC-PYAR TRUST",
+      "kind": "ngo",
+      "lat": 11.9477468,
+      "lng": 79.8362665,
+      "address": "Pillaiyar Koil Street, Vaithikuppam, Puducherry",
+      "hours": ""
+    },
+    {
+      "id": "node/3942856558",
+      "name": "world union",
+      "kind": "ngo",
+      "lat": 11.9383329,
+      "lng": 79.8336523,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/3942890998",
+      "name": "Elegance - Reflection of Graneur",
+      "kind": "ngo",
+      "lat": 11.9273109,
+      "lng": 79.8320422,
+      "address": "Rue Labourdonnais, Puducherry",
+      "hours": ""
+    },
+    {
+      "id": "node/4275690250",
+      "name": "Amnesty International",
+      "kind": "ngo",
+      "lat": 12.9790088,
+      "lng": 77.6363845,
+      "address": "13th Cross",
+      "hours": ""
+    },
+    {
+      "id": "node/4315529536",
+      "name": "Plong",
+      "kind": "ngo",
+      "lat": 12.9696627,
+      "lng": 77.6365282,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/4350001284",
+      "name": "Innovation and Science Promotion Foundation",
+      "kind": "ngo",
+      "lat": 13.0041354,
+      "lng": 77.5623508,
+      "address": "11th Main Road, Bengaluru",
+      "hours": "08:30-18:00"
+    },
+    {
+      "id": "node/4472250084",
+      "name": "The Himachal and Punjab Gorkha Association",
+      "kind": "ngo",
+      "lat": 32.2077181,
+      "lng": 76.3276739,
+      "address": "Shyam Nagar Road, Dharamsala",
+      "hours": ""
+    },
+    {
+      "id": "node/4472516796",
+      "name": "Institute For Cultural Research and Action",
+      "kind": "ngo",
+      "lat": 12.9812972,
+      "lng": 77.6476388,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/4693434845",
+      "name": "Worth trust",
+      "kind": "ngo",
+      "lat": 12.9672528,
+      "lng": 79.139014,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/4749166707",
+      "name": "Victory Youth Association - VICYA",
+      "kind": "ngo",
+      "lat": 13.0820347,
+      "lng": 79.6876325,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5013716368",
+      "name": "WWF for nature india",
+      "kind": "ngo",
+      "lat": 34.1653759,
+      "lng": 77.5830251,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5037460625",
+      "name": "Volunteering Opportunities",
+      "kind": "ngo",
+      "lat": 21.506011,
+      "lng": 70.468032,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5091763041",
+      "name": "Chetna NGO",
+      "kind": "ngo",
+      "lat": 28.5626549,
+      "lng": 77.2134745,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5229561308",
+      "name": "SIOL quiz club",
+      "kind": "ngo",
+      "lat": 11.9415408,
+      "lng": 79.8095924,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5251291621",
+      "name": "Aadhar Cc",
+      "kind": "ngo",
+      "lat": 19.2859078,
+      "lng": 72.8821789,
+      "address": "Shanti Vidya Nagri Road",
+      "hours": ""
+    },
+    {
+      "id": "node/5292943852",
+      "name": "Andhra Maha Sabha",
+      "kind": "ngo",
+      "lat": 11.9406625,
+      "lng": 79.8260594,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5385183325",
+      "name": "एनिमल ऐड",
+      "kind": "ngo",
+      "lat": 24.6324145,
+      "lng": 73.6369443,
+      "address": "",
+      "hours": "Mo-Su 09:00-18:00"
+    },
+    {
+      "id": "node/5398993690",
+      "name": "Nezhavalar nagar Youth welfare association",
+      "kind": "ngo",
+      "lat": 11.9632958,
+      "lng": 79.8180455,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5432838235",
+      "name": "Wildlife SOS - Volunteers House",
+      "kind": "ngo",
+      "lat": 27.2335719,
+      "lng": 77.889007,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5469029529",
+      "name": "Swecha Office",
+      "kind": "ngo",
+      "lat": 17.4359743,
+      "lng": 78.3604038,
+      "address": "Nehru Outer Ring Road, Beside Centre for Good Governance, Greenlands colony, Gachibowli 'X'Roads, Sherilingampally, Rangareddy Dt.,",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/5522032221",
+      "name": "Salaam Baalak Trust Office",
+      "kind": "ngo",
+      "lat": 28.6418902,
+      "lng": 77.2152603,
+      "address": "Gali Chandi Wali, New Delhi",
+      "hours": ""
+    },
+    {
+      "id": "node/5525077111",
+      "name": "Learning Space Foundation",
+      "kind": "ngo",
+      "lat": 19.5024662,
+      "lng": 73.0298258,
+      "address": "At Kelthan Gorad Raod Tal Wada, Dist Palghar, Near Vajreshwari, Palghar",
+      "hours": "Mo-Fr 09:00-17:00"
+    },
+    {
+      "id": "node/5585526135",
+      "name": "No food waste facility",
+      "kind": "ngo",
+      "lat": 10.8308259,
+      "lng": 78.6987093,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5604053622",
+      "name": "Anantha shishu nivasa",
+      "kind": "ngo",
+      "lat": 12.9416432,
+      "lng": 77.5669962,
+      "address": "Bull Temple Road, 6thMain Road",
+      "hours": "Mo-Sa 11:30-17:30"
+    },
+    {
+      "id": "node/5609346222",
+      "name": "Namma mane",
+      "kind": "ngo",
+      "lat": 12.9641358,
+      "lng": 77.6472619,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5609365722",
+      "name": "YMCA dream home",
+      "kind": "ngo",
+      "lat": 13.0256565,
+      "lng": 77.6189083,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5616719721",
+      "name": "Kirubai Project",
+      "kind": "ngo",
+      "lat": 13.0679365,
+      "lng": 77.642652,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5616737024",
+      "name": "Santhosha Samsara",
+      "kind": "ngo",
+      "lat": 13.0677182,
+      "lng": 77.6426191,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5616996521",
+      "name": "The refuge foundation",
+      "kind": "ngo",
+      "lat": 13.0652996,
+      "lng": 77.647434,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5619006321",
+      "name": "Home of Faith",
+      "kind": "ngo",
+      "lat": 13.0713862,
+      "lng": 77.65634,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5625995921",
+      "name": "Living Hope",
+      "kind": "ngo",
+      "lat": 13.0430746,
+      "lng": 77.6081198,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5632289725",
+      "name": "Sukanya ghar- SATH",
+      "kind": "ngo",
+      "lat": 12.9906539,
+      "lng": 77.6871725,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5632413921",
+      "name": "Shishu Mandir",
+      "kind": "ngo",
+      "lat": 13.0372009,
+      "lng": 77.7121393,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5632636923",
+      "name": "Abhayadhama",
+      "kind": "ngo",
+      "lat": 12.980077,
+      "lng": 77.7485727,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5640992524",
+      "name": "Telugu desam karyalayam",
+      "kind": "ngo",
+      "lat": 16.4629946,
+      "lng": 80.6174305,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5669474776",
+      "name": "Quest Alliance",
+      "kind": "ngo",
+      "lat": 25.8525428,
+      "lng": 85.7733427,
+      "address": "near shiva hero show room, samstipur",
+      "hours": ""
+    },
+    {
+      "id": "node/5774539941",
+      "name": "MSF India",
+      "kind": "ngo",
+      "lat": 28.5591636,
+      "lng": 77.2402846,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/5890165453",
+      "name": "Pukar",
+      "kind": "ngo",
+      "lat": 19.0612233,
+      "lng": 72.8423376,
+      "address": "Municipal Tenementsm Shivajinagar, Bandra, Mumbai",
+      "hours": ""
+    },
+    {
+      "id": "node/5892458785",
+      "name": "சட்ட பஞ்சாயத்து இயக்கம்",
+      "kind": "ngo",
+      "lat": 12.9876045,
+      "lng": 80.2542499,
+      "address": "Appucoloney,thiruvamayur",
+      "hours": "Mo-Su 10:00-17:00"
+    },
+    {
+      "id": "node/5960751786",
+      "name": "Akhil Bhartiya smt Leelawati Manila nal Jafri kya samaan Kalyan samiti",
+      "kind": "ngo",
+      "lat": 28.5308157,
+      "lng": 77.2179244,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6087170485",
+      "name": "centre for sustainable agriculture (CSA)",
+      "kind": "ngo",
+      "lat": 17.4267187,
+      "lng": 78.540085,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6123737151",
+      "name": "Krantijyoti Savitribai Phule Bahuddeshiya Sanstha",
+      "kind": "ngo",
+      "lat": 19.9343229,
+      "lng": 79.8931861,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6265425785",
+      "name": "Antenna Trust",
+      "kind": "ngo",
+      "lat": 9.9795951,
+      "lng": 78.1622237,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6284673523",
+      "name": "Youth Alliance",
+      "kind": "ngo",
+      "lat": 28.5745089,
+      "lng": 77.2391962,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6295710682",
+      "name": "Gram Vikas",
+      "kind": "ngo",
+      "lat": 19.2856199,
+      "lng": 84.7283037,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6320110585",
+      "name": "Indian Medical Association, Thrissur Branch",
+      "kind": "ngo",
+      "lat": 10.5139064,
+      "lng": 76.2173394,
+      "address": "TB Road",
+      "hours": "Mo-Fr 09:00-18:00"
+    },
+    {
+      "id": "node/6367890802",
+      "name": "PWD Office",
+      "kind": "ngo",
+      "lat": 10.9615853,
+      "lng": 78.0806211,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6368484259",
+      "name": "Doers",
+      "kind": "ngo",
+      "lat": 31.0928175,
+      "lng": 77.1719589,
+      "address": "Dyerton Estate, Beerkhana, Shimla",
+      "hours": "Mo-Sa 10:00-18:00"
+    },
+    {
+      "id": "node/6395280685",
+      "name": "Udaipur Happiness Project",
+      "kind": "ngo",
+      "lat": 24.6158088,
+      "lng": 73.6869184,
+      "address": "",
+      "hours": "Mo-Su 11:00-18:00"
+    },
+    {
+      "id": "node/6440377300",
+      "name": "Association of People with Disability",
+      "kind": "ngo",
+      "lat": 13.007447,
+      "lng": 77.6232635,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6443796289",
+      "name": "Savithri Bai Phoole Educatiknal Trust",
+      "kind": "ngo",
+      "lat": 13.4019167,
+      "lng": 78.049995,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6499093185",
+      "name": "Enviro Vigil",
+      "kind": "ngo",
+      "lat": 19.1935806,
+      "lng": 72.9855997,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6586189079",
+      "name": "Space Kerala",
+      "kind": "ngo",
+      "lat": 8.5158413,
+      "lng": 76.9525963,
+      "address": "Watts Lane, Nanthancode",
+      "hours": "Mo-Fr 10:00-17:00"
+    },
+    {
+      "id": "node/6688394990",
+      "name": "Magalir Satta Uthavi Maiyam (MSUM)",
+      "kind": "ngo",
+      "lat": 13.0913122,
+      "lng": 80.2131224,
+      "address": "6th Main Road, Anna Nagar, Chennai",
+      "hours": ""
+    },
+    {
+      "id": "node/6698608889",
+      "name": "Kolam",
+      "kind": "ngo",
+      "lat": 24.5841358,
+      "lng": 73.6866667,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6763252487",
+      "name": "mozhi trust",
+      "kind": "ngo",
+      "lat": 12.987933,
+      "lng": 80.2580053,
+      "address": "3rd East Street",
+      "hours": ""
+    },
+    {
+      "id": "node/6811740597",
+      "name": "River Research Center",
+      "kind": "ngo",
+      "lat": 10.4702688,
+      "lng": 76.2472156,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/6886594854",
+      "name": "Indian Red Cross Society - Karnataka Red Cross Blood Bank",
+      "kind": "ngo",
+      "lat": 12.9843552,
+      "lng": 77.5787035,
+      "address": "Bengaluru, BENGALURU URBAN, Karnataka",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/7053508462",
+      "name": "Catering Assosiation",
+      "kind": "ngo",
+      "lat": 8.5159164,
+      "lng": 76.9547721,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7057741986",
+      "name": "Damien Foundation India Trust",
+      "kind": "ngo",
+      "lat": 13.0713047,
+      "lng": 80.2507551,
+      "address": "Venugopal Avenue",
+      "hours": ""
+    },
+    {
+      "id": "node/7111770479",
+      "name": "akshaya centre",
+      "kind": "ngo",
+      "lat": 10.5643075,
+      "lng": 76.0631014,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7170011249",
+      "name": "Ikhlas Trust",
+      "kind": "ngo",
+      "lat": 33.9286512,
+      "lng": 75.1133083,
+      "address": "Old Bazar, Tral",
+      "hours": ""
+    },
+    {
+      "id": "node/7176651803",
+      "name": "Kassia",
+      "kind": "ngo",
+      "lat": 12.9746323,
+      "lng": 77.5472612,
+      "address": "Chord Road, Vijayanagar, Bengaluru",
+      "hours": ""
+    },
+    {
+      "id": "node/7182965885",
+      "name": "Spato And Dakf Office",
+      "kind": "ngo",
+      "lat": 8.495445,
+      "lng": 76.9521522,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7184401786",
+      "name": "Kssp",
+      "kind": "ngo",
+      "lat": 8.4896175,
+      "lng": 76.9435533,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7227069414",
+      "name": "Kailash Satyarthi Children's Foundation",
+      "kind": "ngo",
+      "lat": 28.5674127,
+      "lng": 77.2614742,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7331034185",
+      "name": "Malanadu Media Hub",
+      "kind": "ngo",
+      "lat": 9.984543,
+      "lng": 76.3057277,
+      "address": "Thammanam Pulleppady Road",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/7391407058",
+      "name": "Green Army Training Centre",
+      "kind": "ngo",
+      "lat": 10.6402667,
+      "lng": 76.2101343,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7457790496",
+      "name": "Sevabharathi Thiruvalla",
+      "kind": "ngo",
+      "lat": 9.3734003,
+      "lng": 76.5633111,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7485093044",
+      "name": "Nair Service Society",
+      "kind": "ngo",
+      "lat": 9.2183331,
+      "lng": 76.7768316,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7694938486",
+      "name": "OR trust of geolscience",
+      "kind": "ngo",
+      "lat": 30.3755336,
+      "lng": 78.0829154,
+      "address": "Rajpur-Mussoorie Road",
+      "hours": "Mo-Sa 10:00-13:00"
+    },
+    {
+      "id": "node/7973171016",
+      "name": "ASU Office",
+      "kind": "ngo",
+      "lat": 25.6568305,
+      "lng": 94.0984124,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/7973171017",
+      "name": "NSF Office",
+      "kind": "ngo",
+      "lat": 25.6711878,
+      "lng": 94.1077957,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8051583470",
+      "name": "National Institute of Urban Affairs",
+      "kind": "ngo",
+      "lat": 28.5898375,
+      "lng": 77.225891,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8219719307",
+      "name": "Sunaadalahari",
+      "kind": "ngo",
+      "lat": 13.0317124,
+      "lng": 80.2565933,
+      "address": "CP Ramaswamy Road, Chennai",
+      "hours": ""
+    },
+    {
+      "id": "node/8226642806",
+      "name": "Neelimangalam Coir Society",
+      "kind": "ngo",
+      "lat": 9.7240791,
+      "lng": 76.3221304,
+      "address": "vayalar road, Pattanakkad Vayalar",
+      "hours": ""
+    },
+    {
+      "id": "node/8308429191",
+      "name": "Feminist Approach to Technology",
+      "kind": "ngo",
+      "lat": 28.567495,
+      "lng": 77.249016,
+      "address": "Lajpat Nagar 2, New Delhi",
+      "hours": "Mo-Fr 09:30-17:30"
+    },
+    {
+      "id": "node/8363927147",
+      "name": "Asso",
+      "kind": "ngo",
+      "lat": 11.0784293,
+      "lng": 76.5714093,
+      "address": "Seenkara, Attappadi, Kerala",
+      "hours": ""
+    },
+    {
+      "id": "node/8420048501",
+      "name": "Sewagram Gramakendram",
+      "kind": "ngo",
+      "lat": 9.0835225,
+      "lng": 76.7961877,
+      "address": "earathuvadakku, pattazy",
+      "hours": ""
+    },
+    {
+      "id": "node/8661319337",
+      "name": "Volontariat",
+      "kind": "ngo",
+      "lat": 11.9213426,
+      "lng": 79.8253546,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8669165842",
+      "name": "Shelter Home for Urban Homeless",
+      "kind": "night",
+      "lat": 12.9586134,
+      "lng": 80.1872722,
+      "address": "Chennai",
+      "hours": ""
+    },
+    {
+      "id": "node/8894621503",
+      "name": "Wayanad Social Service Society Building",
+      "kind": "ngo",
+      "lat": 11.8421768,
+      "lng": 75.9208864,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8918801342",
+      "name": "Akshaya Centre",
+      "kind": "ngo",
+      "lat": 11.5002454,
+      "lng": 75.7931957,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8918958129",
+      "name": "Outreach",
+      "kind": "ngo",
+      "lat": 13.638517,
+      "lng": 77.5225264,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/8977380275",
+      "name": "Gramaseva Kendram, Bhaskernagar",
+      "kind": "ngo",
+      "lat": 8.3773771,
+      "lng": 77.0534967,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9002235227",
+      "name": "Daarul-Atta",
+      "kind": "ngo",
+      "lat": 34.1047113,
+      "lng": 74.8223721,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9019093269",
+      "name": "Vattanathra Nair Service Society Office",
+      "kind": "ngo",
+      "lat": 10.4419244,
+      "lng": 76.2880048,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9026438058",
+      "name": "Pookode Nair Service Society Office",
+      "kind": "ngo",
+      "lat": 10.4399813,
+      "lng": 76.2951008,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9055318241",
+      "name": "Children of Topsia",
+      "kind": "ngo",
+      "lat": 22.535211,
+      "lng": 88.3898699,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9107726026",
+      "name": "Khadi Board Office (SC Self Employment Scheme)",
+      "kind": "ngo",
+      "lat": 10.4322282,
+      "lng": 76.290366,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9110507305",
+      "name": "ALL INDIA INSTITUTE OF LOCAL SELF GOVERNMENT",
+      "kind": "ngo",
+      "lat": 17.3369697,
+      "lng": 78.5714825,
+      "address": "National highway 65, Vanasthalipuram",
+      "hours": "Mo-Su 10:00-22:00"
+    },
+    {
+      "id": "node/9111400913",
+      "name": "Sreekrishnapuram Nair Service Society Mandiram",
+      "kind": "ngo",
+      "lat": 10.4364636,
+      "lng": 76.2711446,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9131883217",
+      "name": "Al-Khairaat Trust",
+      "kind": "ngo",
+      "lat": 34.1795995,
+      "lng": 74.8073966,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9196854832",
+      "name": "National Association for the Blind (NAB), Uttarakhand",
+      "kind": "ngo",
+      "lat": 29.2170444,
+      "lng": 79.544364,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9310768217",
+      "name": "NSS room- Gec, wayanad (168&263)",
+      "kind": "ngo",
+      "lat": 11.8332825,
+      "lng": 75.9703746,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9352091627",
+      "name": "Mahila Samajam",
+      "kind": "ngo",
+      "lat": 10.0814656,
+      "lng": 76.5113913,
+      "address": "Pulluvazhi",
+      "hours": ""
+    },
+    {
+      "id": "node/9360052318",
+      "name": "மனித நேய மக்கள் கட்சி தலைமை அலுவலகம்",
+      "kind": "ngo",
+      "lat": 13.098322,
+      "lng": 80.2917114,
+      "address": "Vadamaracoir Street",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/9437014126",
+      "name": "KGNM Trust, Indore",
+      "kind": "ngo",
+      "lat": 22.6463388,
+      "lng": 75.8889452,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9654351744",
+      "name": "A Hundred Hands",
+      "kind": "ngo",
+      "lat": 12.9644307,
+      "lng": 77.6151761,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9761019355",
+      "name": "Islampur Ramkrishnapally Rural Welfare Society",
+      "kind": "ngo",
+      "lat": 26.2544722,
+      "lng": 88.1888812,
+      "address": "Islampur",
+      "hours": ""
+    },
+    {
+      "id": "node/9765319327",
+      "name": "Kerala Poorakkali Acadamy",
+      "kind": "ngo",
+      "lat": 12.110968,
+      "lng": 75.2186197,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9819044627",
+      "name": "Aarna Foundation NGO",
+      "kind": "ngo",
+      "lat": 19.2079554,
+      "lng": 72.9534128,
+      "address": "Thane (West)",
+      "hours": ""
+    },
+    {
+      "id": "node/9849510364",
+      "name": "Gandhi Manav Kalyan Society",
+      "kind": "ngo",
+      "lat": 24.5186014,
+      "lng": 73.3610604,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9901485057",
+      "name": "KSFE Cherthala Evening Branch",
+      "kind": "ngo",
+      "lat": 9.6911153,
+      "lng": 76.3390471,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/9939052117",
+      "name": "Srinivasa gandhi nilayam",
+      "kind": "ngo",
+      "lat": 13.0402209,
+      "lng": 80.2571822,
+      "address": "Ambujammal Street",
+      "hours": "Mo-Su 11:00-16:00"
+    },
+    {
+      "id": "node/9989904667",
+      "name": "Gandhi Manav Kalyan Society",
+      "kind": "ngo",
+      "lat": 24.5987945,
+      "lng": 73.7086533,
+      "address": "Kamla Nagar, Behind M & S Complex New Bhupalpura, 100 Ft Shobhagpura Road, Udaipur",
+      "hours": ""
+    },
+    {
+      "id": "node/9995919872",
+      "name": "KSTA Office",
+      "kind": "ngo",
+      "lat": 9.67822,
+      "lng": 76.3407701,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10239633214",
+      "name": "Dhas Gramin Vikas Kendra",
+      "kind": "ngo",
+      "lat": 22.6735345,
+      "lng": 75.877872,
+      "address": "Krishnodaya Nagar, Indore",
+      "hours": ""
+    },
+    {
+      "id": "node/10248417357",
+      "name": "School for Democracy",
+      "kind": "ngo",
+      "lat": 25.705154,
+      "lng": 74.1067524,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10539820145",
+      "name": "NEVER SAY NO FORUM",
+      "kind": "ngo",
+      "lat": 29.937096,
+      "lng": 78.078632,
+      "address": "",
+      "hours": "Mo-Fr 09:00-17:00"
+    },
+    {
+      "id": "node/10605409406",
+      "name": "Abhinna Bangla",
+      "kind": "ngo",
+      "lat": 22.4914567,
+      "lng": 88.3872785,
+      "address": "Lake East 4th Road",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/10635436105",
+      "name": "CHOUDHARNI BK",
+      "kind": "ngo",
+      "lat": 19.7530949,
+      "lng": 76.6759126,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10681246605",
+      "name": "TransMom foundation",
+      "kind": "ngo",
+      "lat": 11.040244,
+      "lng": 76.9361898,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10722611566",
+      "name": "Dustypaws Organisation",
+      "kind": "ngo",
+      "lat": 18.6069939,
+      "lng": 73.7344608,
+      "address": "Marunji Road, Hinjawadi",
+      "hours": ""
+    },
+    {
+      "id": "node/10722659137",
+      "name": "Telepathic Animal Communicator - Goonj",
+      "kind": "ngo",
+      "lat": 18.5885427,
+      "lng": 73.7372499,
+      "address": "Hinjawadi Phase 1 road, Hinjawadi",
+      "hours": ""
+    },
+    {
+      "id": "node/10722685162",
+      "name": "Progressive Welfare Association",
+      "kind": "ngo",
+      "lat": 18.6074587,
+      "lng": 73.722724,
+      "address": "Marunji Road, Hinjawadi",
+      "hours": ""
+    },
+    {
+      "id": "node/10722696330",
+      "name": "Buchdepatil Nagar Small",
+      "kind": "ngo",
+      "lat": 18.6122852,
+      "lng": 73.7161996,
+      "address": "Marunji Road, मारुंजी",
+      "hours": ""
+    },
+    {
+      "id": "node/10722696734",
+      "name": "Navkshitij",
+      "kind": "ngo",
+      "lat": 18.6131597,
+      "lng": 73.7123713,
+      "address": "Marunji Road, Pune",
+      "hours": ""
+    },
+    {
+      "id": "node/10722698909",
+      "name": "A Ray Of Hope Charitable Trust",
+      "kind": "ngo",
+      "lat": 18.5967361,
+      "lng": 73.7635202,
+      "address": "Datta Mandir Road",
+      "hours": ""
+    },
+    {
+      "id": "node/10722702751",
+      "name": "Light Up The Soul Foundation",
+      "kind": "ngo",
+      "lat": 18.5937959,
+      "lng": 73.7570326,
+      "address": "411, The Address Commercia Mumbai-Bangalore Highway, Near Hinjewadi, Wakad Flyover, Wakad, Pune, Maharashtra 411057",
+      "hours": ""
+    },
+    {
+      "id": "node/10722704909",
+      "name": "Resourceful Education Foundation",
+      "kind": "ngo",
+      "lat": 18.6011365,
+      "lng": 73.7642864,
+      "address": "Datta Mandir Road, Pune",
+      "hours": ""
+    },
+    {
+      "id": "node/10750342306",
+      "name": "SOS Children's villages",
+      "kind": "ngo",
+      "lat": 28.5311592,
+      "lng": 77.149322,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10798488030",
+      "name": "Sunni Centre",
+      "kind": "ngo",
+      "lat": 12.0940559,
+      "lng": 75.3498472,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10798488032",
+      "name": "Islamic Centre",
+      "kind": "ngo",
+      "lat": 12.0945509,
+      "lng": 75.3494451,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/10864035906",
+      "name": "Belgachia Eid Milan Committe",
+      "kind": "ngo",
+      "lat": 22.6053072,
+      "lng": 88.3848066,
+      "address": "Belgachia Road",
+      "hours": ""
+    },
+    {
+      "id": "node/10864036605",
+      "name": "Three Star Sports Club",
+      "kind": "ngo",
+      "lat": 22.6056007,
+      "lng": 88.384929,
+      "address": "Belgachia Road",
+      "hours": ""
+    },
+    {
+      "id": "node/10888996379",
+      "name": "Rain Basera",
+      "kind": "rain",
+      "lat": 24.9532184,
+      "lng": 84.0116231,
+      "address": "Near Peer Baba, Sasaram",
+      "hours": ""
+    },
+    {
+      "id": "node/10932044475",
+      "name": "TECHNOLOGY INNOVATION IN EXPLORATION AND MINING FOUNDATION (TEXMiN)",
+      "kind": "ngo",
+      "lat": 23.8124726,
+      "lng": 86.43849,
+      "address": "IIT(ISM) Dhanbad, Dhanbad",
+      "hours": "Mo - Fri 09:30 AM - 06:30 PM"
+    },
+    {
+      "id": "node/10965458308",
+      "name": "Bengaluru Science & Technology cluster",
+      "kind": "ngo",
+      "lat": 13.0132336,
+      "lng": 77.5688177,
+      "address": "",
+      "hours": "Mo-Fr 09:00-17:00"
+    },
+    {
+      "id": "node/11098852505",
+      "name": "Vision Educare Aacademy",
+      "kind": "ngo",
+      "lat": 18.9973677,
+      "lng": 73.1222208,
+      "address": "Road no. 16",
+      "hours": ""
+    },
+    {
+      "id": "node/11166386195",
+      "name": "Thampan Thomas Foundation",
+      "kind": "ngo",
+      "lat": 9.9605538,
+      "lng": 76.3081584,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11166520618",
+      "name": "Bolbala Trust",
+      "kind": "ngo",
+      "lat": 21.5161095,
+      "lng": 70.4444067,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11178123513",
+      "name": "Sree Ramaseva Mandali Foundation",
+      "kind": "ngo",
+      "lat": 12.9576037,
+      "lng": 77.5685697,
+      "address": "SV Narayanaswamy Rao Marg",
+      "hours": ""
+    },
+    {
+      "id": "node/11228824231",
+      "name": "Software Freedom Law Center, India",
+      "kind": "ngo",
+      "lat": 28.5849068,
+      "lng": 77.2424164,
+      "address": "Birbal Road, New Delhi",
+      "hours": "Mo-Fr 10:00-19:00"
+    },
+    {
+      "id": "node/11240215839",
+      "name": "NSS union office",
+      "kind": "ngo",
+      "lat": 12.039468,
+      "lng": 75.3575498,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11240515861",
+      "name": "Gram Seva Mandal",
+      "kind": "ngo",
+      "lat": 20.7525348,
+      "lng": 78.616796,
+      "address": "",
+      "hours": "Mo-Tu,Th-Su 08:00-12:00,13:30-17:30"
+    },
+    {
+      "id": "node/11257301508",
+      "name": "Cancure Foundation",
+      "kind": "ngo",
+      "lat": 9.9461859,
+      "lng": 76.294967,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11262407465",
+      "name": "India red cross: goa state branch",
+      "kind": "ngo",
+      "lat": 15.498455,
+      "lng": 73.8273054,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11315554646",
+      "name": "Eureka Club and Welfare Organisation",
+      "kind": "ngo",
+      "lat": 26.5159335,
+      "lng": 88.7234752,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11468881519",
+      "name": "Swecha Andhra Pradesh",
+      "kind": "ngo",
+      "lat": 16.5071093,
+      "lng": 80.6454387,
+      "address": "Jammi chettu center, Vijayawada, Krishna",
+      "hours": "PH,Mo-Su 09:00-20:00"
+    },
+    {
+      "id": "node/11573979322",
+      "name": "MBVK",
+      "kind": "ngo",
+      "lat": 16.5079483,
+      "lng": 80.6269013,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11581118978",
+      "name": "Child Vikas Foundations",
+      "kind": "ngo",
+      "lat": 16.5070129,
+      "lng": 80.6454235,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11609359627",
+      "name": "Pendurti Journalist Welfare Society",
+      "kind": "ngo",
+      "lat": 17.8123867,
+      "lng": 83.2074297,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11655358069",
+      "name": "Prema Samajam",
+      "kind": "ngo",
+      "lat": 17.7188736,
+      "lng": 83.3015862,
+      "address": "RTC Complex Road",
+      "hours": "Su-Fr 08:00-20:00"
+    },
+    {
+      "id": "node/11662154771",
+      "name": "Shelter For Urban Homeless",
+      "kind": "night",
+      "lat": 16.500398,
+      "lng": 80.6336512,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11680844203",
+      "name": "Yuvaka Sangha",
+      "kind": "ngo",
+      "lat": 12.9274226,
+      "lng": 77.5877197,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11688400778",
+      "name": "Arya Tara Charitable Trust",
+      "kind": "ngo",
+      "lat": 24.7107452,
+      "lng": 84.9962157,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11690704875",
+      "name": "Mitra Sewa Foundation",
+      "kind": "ngo",
+      "lat": 26.8856419,
+      "lng": 80.9986881,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11690739322",
+      "name": "Red Cross",
+      "kind": "ngo",
+      "lat": 28.8006682,
+      "lng": 76.1427344,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11691547913",
+      "name": "Samaj Kalyan Nidesalay",
+      "kind": "ngo",
+      "lat": 29.1871118,
+      "lng": 79.5025478,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11698437512",
+      "name": "aanganwadi",
+      "kind": "ngo",
+      "lat": 26.090825,
+      "lng": 76.4721985,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11716167797",
+      "name": "New Horizons education charity",
+      "kind": "ngo",
+      "lat": 26.8860473,
+      "lng": 81.0054004,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11792461215",
+      "name": "South India AIDS Action Programme",
+      "kind": "ngo",
+      "lat": 12.9739794,
+      "lng": 80.2599858,
+      "address": "first cross street",
+      "hours": ""
+    },
+    {
+      "id": "node/11868980082",
+      "name": "Lachit Jyoti Mahila Samity",
+      "kind": "ngo",
+      "lat": 26.172945,
+      "lng": 91.7615399,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/11960776695",
+      "name": "Internet Freedom Foundation",
+      "kind": "ngo",
+      "lat": 28.5385473,
+      "lng": 77.2492158,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12033134572",
+      "name": "Adharam Ezhuthu",
+      "kind": "ngo",
+      "lat": 9.9481843,
+      "lng": 76.347688,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12055641911",
+      "name": "CSC Digital Seva",
+      "kind": "ngo",
+      "lat": 9.9948372,
+      "lng": 76.2923691,
+      "address": "Kaloor-Kadavanthra Road, Kaloor, Kochi, Ernakulam, KL",
+      "hours": "Mo-Sa 09:00-17:00"
+    },
+    {
+      "id": "node/12135560011",
+      "name": "Ramakrishna Ashram Kutir",
+      "kind": "ngo",
+      "lat": 28.6464173,
+      "lng": 77.1880449,
+      "address": "Saraswati Marg",
+      "hours": ""
+    },
+    {
+      "id": "node/12145967499",
+      "name": "Help Age India",
+      "kind": "ngo",
+      "lat": 9.9634762,
+      "lng": 76.2940503,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12252741909",
+      "name": "Bathinda Press Club",
+      "kind": "ngo",
+      "lat": 30.202807,
+      "lng": 74.9500635,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12350486701",
+      "name": "Forest",
+      "kind": "ngo",
+      "lat": 12.5472443,
+      "lng": 76.7003088,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12369327483",
+      "name": "Society To Prevent Cruelty Of Animals",
+      "kind": "ngo",
+      "lat": 12.9230834,
+      "lng": 79.1314635,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12375808283",
+      "name": "International Committee of the Red Cross",
+      "kind": "ngo",
+      "lat": 28.5630326,
+      "lng": 77.1620527,
+      "address": "Vasant Marg, New Delhi",
+      "hours": ""
+    },
+    {
+      "id": "node/12408679451",
+      "name": "Samagata Foundation",
+      "kind": "ngo",
+      "lat": 12.9757536,
+      "lng": 77.6027177,
+      "address": "Church Street, Shanthala Nagar, Bengaluru",
+      "hours": ""
+    },
+    {
+      "id": "node/12528765157",
+      "name": "Masoom Duniya(School For Special Children)",
+      "kind": "ngo",
+      "lat": 28.617594,
+      "lng": 77.0328185,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12596191375",
+      "name": "PIPRA OFFICE BLOCK",
+      "kind": "ngo",
+      "lat": 26.1575976,
+      "lng": 86.8018752,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12596310768",
+      "name": "Government Night Shelters",
+      "kind": "night",
+      "lat": 24.6926675,
+      "lng": 78.420471,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12596611501",
+      "name": "Anveshi Research Centre for Women's Studies",
+      "kind": "ngo",
+      "lat": 17.403787,
+      "lng": 78.5186634,
+      "address": "Lane B",
+      "hours": "Tu-Su 09:00-18:00"
+    },
+    {
+      "id": "node/12609542988",
+      "name": "ShikshaLokam",
+      "kind": "ngo",
+      "lat": 12.9060669,
+      "lng": 77.5836596,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12631085834",
+      "name": "government night shelters",
+      "kind": "night",
+      "lat": 25.6225694,
+      "lng": 83.7584547,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12680797156",
+      "name": "Urooj Foundation",
+      "kind": "ngo",
+      "lat": 28.6239623,
+      "lng": 77.2907437,
+      "address": "Gali Number 5, Mandawali, Delhi",
+      "hours": ""
+    },
+    {
+      "id": "node/12785542628",
+      "name": "Citizens Hub",
+      "kind": "ngo",
+      "lat": 15.497829,
+      "lng": 73.8243218,
+      "address": "Mahatma Gandhi Road, Panjim, North Goa",
+      "hours": ""
+    },
+    {
+      "id": "node/12809319285",
+      "name": "BWSSB Employee's Association",
+      "kind": "ngo",
+      "lat": 13.0101007,
+      "lng": 77.5674623,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12850671898",
+      "name": "Public night shelters",
+      "kind": "night",
+      "lat": 25.2400437,
+      "lng": 86.9415572,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12942225042",
+      "name": "Life Project For Youth",
+      "kind": "ngo",
+      "lat": 28.5002244,
+      "lng": 77.2266136,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/12956024765",
+      "name": "The DHAN Academy",
+      "kind": "ngo",
+      "lat": 9.9909865,
+      "lng": 77.9592204,
+      "address": "Thenkarai, Mullipallam (PO), Mullipallam (PO), Madurai",
+      "hours": ""
+    },
+    {
+      "id": "node/13004476938",
+      "name": "Press Club Chityal",
+      "kind": "ngo",
+      "lat": 17.232781,
+      "lng": 79.1234445,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13016771412",
+      "name": "Gitali Mohila Commitee",
+      "kind": "ngo",
+      "lat": 26.1772167,
+      "lng": 91.8036585,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13016771444",
+      "name": "Sarbudoy Sahajug Mohila Commitee",
+      "kind": "ngo",
+      "lat": 26.179418,
+      "lng": 91.8081805,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13048461935",
+      "name": "Citizen Digital Foundation",
+      "kind": "ngo",
+      "lat": 8.5059747,
+      "lng": 76.9612889,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13067345321",
+      "name": "CCDT Office",
+      "kind": "ngo",
+      "lat": 19.0530701,
+      "lng": 72.8288082,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13110030036",
+      "name": "NADI Foundation",
+      "kind": "ngo",
+      "lat": 8.4985714,
+      "lng": 76.9660984,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13110965595",
+      "name": "Rainmatter Foundation",
+      "kind": "ngo",
+      "lat": 12.92008,
+      "lng": 77.5795242,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13275129248",
+      "name": "Civil Services Officers Institute",
+      "kind": "ngo",
+      "lat": 28.6189845,
+      "lng": 77.2266921,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13285010104",
+      "name": "Waste warriors",
+      "kind": "ngo",
+      "lat": 31.0770486,
+      "lng": 78.1834596,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13293836602",
+      "name": "AKG Centre cpi-m state office",
+      "kind": "ngo",
+      "lat": 8.500771,
+      "lng": 76.9477055,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13307476189",
+      "name": "Wildlife Trust Of India Kannur Kandal Project Field Station",
+      "kind": "ngo",
+      "lat": 12.1020871,
+      "lng": 75.2253001,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13388162290",
+      "name": "Sri Geetha Seva Trust",
+      "kind": "ngo",
+      "lat": 17.7163592,
+      "lng": 83.3042491,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13388908618",
+      "name": "Vice Versa Foundation",
+      "kind": "ngo",
+      "lat": 15.4977088,
+      "lng": 73.8198811,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13403788601",
+      "name": "Pranab Mukherjee Sonatikuri House",
+      "kind": "ngo",
+      "lat": 24.4723975,
+      "lng": 88.049856,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13449444104",
+      "name": "Spandhana",
+      "kind": "ngo",
+      "lat": 12.7371338,
+      "lng": 77.303399,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13476188201",
+      "name": "CEWAS (center for women advocacy studies)",
+      "kind": "ngo",
+      "lat": 10.0920276,
+      "lng": 78.1736149,
+      "address": "Madurai - Natham Rd, Saranthangi, Tamil Nadu.",
+      "hours": "Mo-Fr 10:00-17:30"
+    },
+    {
+      "id": "node/13513594620",
+      "name": "14 Trees Foundation",
+      "kind": "ngo",
+      "lat": 18.9338711,
+      "lng": 73.7766269,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13536708274",
+      "name": "Indic Digital Archive Foundation",
+      "kind": "ngo",
+      "lat": 8.496153,
+      "lng": 76.9616697,
+      "address": "DPI Junction, Thiruvananthapuram, Thiruvanathapuram",
+      "hours": ""
+    },
+    {
+      "id": "node/13583135401",
+      "name": "Santi Seba Sangha (শান্তি সেবা সংঘ)",
+      "kind": "ngo",
+      "lat": 22.5286836,
+      "lng": 87.9873501,
+      "address": "",
+      "hours": "Mo-Su 09:00-21:00"
+    },
+    {
+      "id": "node/13624560501",
+      "name": "AIM TRUST FARM HOUSE",
+      "kind": "ngo",
+      "lat": 27.8419917,
+      "lng": 80.5122883,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13690661401",
+      "name": "VKS Tech Services India Pvt. Ltd.",
+      "kind": "ngo",
+      "lat": 20.3096869,
+      "lng": 85.869942,
+      "address": "Satya Vihar",
+      "hours": "Mo-Sa 09:30-18:30"
+    },
+    {
+      "id": "node/13698117601",
+      "name": "DRIVING SCHOOL State Secretary Office TDSWRSO",
+      "kind": "ngo",
+      "lat": 13.1074993,
+      "lng": 80.2028192,
+      "address": "4th Main Road Sidco Nagar Villivakkam Chennai",
+      "hours": "24/7"
+    },
+    {
+      "id": "node/13728878701",
+      "name": "Sree Ragas Trust",
+      "kind": "ngo",
+      "lat": 13.0950948,
+      "lng": 80.2784373,
+      "address": "Nalanna Street",
+      "hours": "Mo-Sa 10:00-18:00"
+    },
+    {
+      "id": "node/13800470083",
+      "name": "Sri Balatripura Sundari Samajam",
+      "kind": "ngo",
+      "lat": 17.7281229,
+      "lng": 83.3005598,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13805477467",
+      "name": "Goa Foundation",
+      "kind": "ngo",
+      "lat": 15.497673,
+      "lng": 73.8307171,
+      "address": "Rua Emídio Garcia",
+      "hours": ""
+    },
+    {
+      "id": "node/13810663655",
+      "name": "People's Watch",
+      "kind": "ngo",
+      "lat": 9.9403105,
+      "lng": 78.1316873,
+      "address": "32, Besant Rd, Chinna Chokikulam,, Madurai,, Madurai",
+      "hours": ""
+    },
+    {
+      "id": "node/13928129001",
+      "name": "Amar Saath Foundation",
+      "kind": "ngo",
+      "lat": 10.0313548,
+      "lng": 76.3164147,
+      "address": "AKG Road",
+      "hours": ""
+    },
+    {
+      "id": "node/13938069136",
+      "name": "Indian National Trust for Art and Cultural Heritage Headquarters",
+      "kind": "ngo",
+      "lat": 28.5917127,
+      "lng": 77.2220885,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13971675956",
+      "name": "Government Homeless Shelter",
+      "kind": "night",
+      "lat": 27.1973667,
+      "lng": 73.7250005,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/13987045201",
+      "name": "Psychology Research and Action Institute",
+      "kind": "ngo",
+      "lat": 9.2631497,
+      "lng": 76.7103525,
+      "address": "Kozhencherry - Ambalakkadavu road, Elavumthitta, Pathanamthitta",
+      "hours": ""
+    },
+    {
+      "id": "node/14024490567",
+      "name": "Ekta Women welfare Society",
+      "kind": "ngo",
+      "lat": 15.9003622,
+      "lng": 74.5187352,
+      "address": "Ekta street, Near Usmaniya Masjid, Belgaum",
+      "hours": "Mo-Fr 09:00-17:00"
+    },
+    {
+      "id": "node/14066767587",
+      "name": "Jana Vignana Vedika (JVV)",
+      "kind": "ngo",
+      "lat": 17.7423996,
+      "lng": 83.239462,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14066767588",
+      "name": "Praja Natya Mandali (PNM)",
+      "kind": "ngo",
+      "lat": 17.742429,
+      "lng": 83.2394434,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14076414401",
+      "name": "PHIA Organisation",
+      "kind": "ngo",
+      "lat": 24.1867391,
+      "lng": 86.3077152,
+      "address": "L.B.S road",
+      "hours": "Mo-Sa 09:30-17:30"
+    },
+    {
+      "id": "node/14108399102",
+      "name": "Satnam Welfare Foundation Satnam street",
+      "kind": "ngo",
+      "lat": 28.6559562,
+      "lng": 77.3112496,
+      "address": "Satnam Welfare foundation",
+      "hours": ""
+    },
+    {
+      "id": "node/14257389501",
+      "name": "District Bar Association Sambalpur",
+      "kind": "ngo",
+      "lat": 21.4546078,
+      "lng": 83.9777891,
+      "address": "Nelson Mandela Chowk",
+      "hours": ""
+    },
+    {
+      "id": "node/14263217901",
+      "name": "Rajghat",
+      "kind": "ngo",
+      "lat": 21.4838577,
+      "lng": 83.9461885,
+      "address": "Ring Road",
+      "hours": ""
+    },
+    {
+      "id": "node/14275882917",
+      "name": "Aarohi Mukhyaalay",
+      "kind": "ngo",
+      "lat": 29.512007,
+      "lng": 79.6219239,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14308147331",
+      "name": "Viparwa",
+      "kind": "ngo",
+      "lat": 12.9647888,
+      "lng": 77.6158051,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14366241228",
+      "name": "Suhrid  Foundation - सुहृद फाउंडेशन",
+      "kind": "ngo",
+      "lat": 19.7951027,
+      "lng": 73.102298,
+      "address": "Vikramgad, Palghar",
+      "hours": ""
+    },
+    {
+      "id": "node/14420016020",
+      "name": "Paras Parivaar",
+      "kind": "ngo",
+      "lat": 28.6939041,
+      "lng": 77.149326,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14430393207",
+      "name": "Durgapur Bidhan Smriti Mancha",
+      "kind": "ngo",
+      "lat": 23.5287628,
+      "lng": 87.3426149,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14433271601",
+      "name": "SIO Headquarters",
+      "kind": "ngo",
+      "lat": 28.5575158,
+      "lng": 77.296378,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "node/14480381101",
+      "name": "RZIM Life Focus Society",
+      "kind": "ngo",
+      "lat": 13.084621,
+      "lng": 80.1769929,
+      "address": "V.G.P. Nagar",
+      "hours": ""
+    },
+    {
+      "id": "node/14488834442",
+      "name": "Kalna Citizens Volunteers Force",
+      "kind": "ngo",
+      "lat": 23.2298637,
+      "lng": 88.3532342,
+      "address": "Kalna, Purba Barddhaman",
+      "hours": ""
+    },
+    {
+      "id": "node/14502143663",
+      "name": "Divyangjan Sahyogam Foundation",
+      "kind": "ngo",
+      "lat": 28.7560339,
+      "lng": 77.1977058,
+      "address": "Main 100 Foota Road, Delhi",
+      "hours": "Tu-Su 10:00-19:00"
+    },
+    {
+      "id": "way/191349933",
+      "name": "AVANI",
+      "kind": "ngo",
+      "lat": 29.7542476,
+      "lng": 80.0489836,
+      "address": "District Pithoragarh",
+      "hours": ""
+    },
+    {
+      "id": "way/249517411",
+      "name": "Samaja",
+      "kind": "ngo",
+      "lat": 12.4073596,
+      "lng": 76.5761172,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/286667049",
+      "name": "Rashtriya Swayamsevak Sangh, Bhilwara",
+      "kind": "ngo",
+      "lat": 25.3512386,
+      "lng": 74.6376072,
+      "address": "Ashok Nagar, Bhilwara",
+      "hours": ""
+    },
+    {
+      "id": "way/291266074",
+      "name": "Gandhi Bhavan",
+      "kind": "ngo",
+      "lat": 12.9880279,
+      "lng": 77.5803274,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/315928641",
+      "name": "Mysore Grahakara Parishat",
+      "kind": "ngo",
+      "lat": 12.3253356,
+      "lng": 76.6395111,
+      "address": "Vivekananda Road, Mysuru",
+      "hours": ""
+    },
+    {
+      "id": "way/328996274",
+      "name": "The Churches' Council for Child and Youth Care",
+      "kind": "ngo",
+      "lat": 12.9731218,
+      "lng": 77.5986467,
+      "address": "Lavelle Road, Bangalore",
+      "hours": "24/7"
+    },
+    {
+      "id": "way/340392933",
+      "name": "WWF-India",
+      "kind": "ngo",
+      "lat": 28.5909721,
+      "lng": 77.2231127,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/343680931",
+      "name": "Arghyam - Safe sustainable water for all",
+      "kind": "ngo",
+      "lat": 12.9705397,
+      "lng": 77.6436174,
+      "address": "12th Main Road",
+      "hours": ""
+    },
+    {
+      "id": "way/350287830",
+      "name": "Red Cross Soceity",
+      "kind": "ngo",
+      "lat": 27.0388653,
+      "lng": 88.2641914,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/359022915",
+      "name": "Jagadis Bose National Science Talent Search (JBNSTS)",
+      "kind": "ngo",
+      "lat": 22.5139401,
+      "lng": 88.3994394,
+      "address": "Rajdanda Main Road, Kolkata",
+      "hours": ""
+    },
+    {
+      "id": "way/359770952",
+      "name": "Vilas Sakhare Social Foundation",
+      "kind": "ngo",
+      "lat": 18.5912836,
+      "lng": 73.7400416,
+      "address": "Hinjawadi - Wakad Road Road, Hinjawadi",
+      "hours": ""
+    },
+    {
+      "id": "way/389329646",
+      "name": "Keystone Foundation",
+      "kind": "ngo",
+      "lat": 11.4308088,
+      "lng": 76.8592298,
+      "address": "Groves Hill Road, Kotagiri",
+      "hours": ""
+    },
+    {
+      "id": "way/439113643",
+      "name": "Mizoram Journalist Association Office",
+      "kind": "ngo",
+      "lat": 22.5322776,
+      "lng": 92.8940076,
+      "address": "Electric Veng, Lawngtlai",
+      "hours": ""
+    },
+    {
+      "id": "way/575099749",
+      "name": "WHO India",
+      "kind": "ngo",
+      "lat": 12.9865689,
+      "lng": 77.6444392,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/601518376",
+      "name": "Oisca Youth Centre",
+      "kind": "ngo",
+      "lat": 11.2628464,
+      "lng": 75.7828948,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/609994594",
+      "name": "Moozhikkulam Sala",
+      "kind": "ngo",
+      "lat": 10.1857488,
+      "lng": 76.3254903,
+      "address": "Moozhikulam, Chalakkudi",
+      "hours": ""
+    },
+    {
+      "id": "way/619540605",
+      "name": "Cooperative Training Centre Cherthala",
+      "kind": "ngo",
+      "lat": 9.6804794,
+      "lng": 76.3350205,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/619613799",
+      "name": "Kerala State Ware Housing Corporation",
+      "kind": "ngo",
+      "lat": 9.6916707,
+      "lng": 76.3411498,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/620220776",
+      "name": "Arookutty service co-op Soaiety Ltd.No .1008",
+      "kind": "ngo",
+      "lat": 9.8549844,
+      "lng": 76.3260862,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/620244702",
+      "name": "Velovottom coir cooperative society",
+      "kind": "ngo",
+      "lat": 9.6964167,
+      "lng": 76.3233563,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/690723276",
+      "name": "Kamala Nehru Night Shelter",
+      "kind": "night",
+      "lat": 11.9525475,
+      "lng": 79.7965861,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/693466161",
+      "name": "Sambhaavnaa Institute",
+      "kind": "ngo",
+      "lat": 32.1073472,
+      "lng": 76.573622,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/732575681",
+      "name": "Gandhi Peace Foundation",
+      "kind": "ngo",
+      "lat": 28.62884,
+      "lng": 77.2375191,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/759396351",
+      "name": "Trivandrum Cultural Centre",
+      "kind": "ngo",
+      "lat": 8.4979383,
+      "lng": 76.946595,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/798101347",
+      "name": "Red Cross",
+      "kind": "ngo",
+      "lat": 10.0200084,
+      "lng": 76.3463775,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/800334504",
+      "name": "Puthilot mapittacheri Kavu temple commite office",
+      "kind": "ngo",
+      "lat": 12.2016471,
+      "lng": 75.1758396,
+      "address": "puthilot -koval road, Puthilot, Kasaragod",
+      "hours": ""
+    },
+    {
+      "id": "way/800481714",
+      "name": "EX Service",
+      "kind": "ngo",
+      "lat": 9.2220283,
+      "lng": 76.7747411,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/836921572",
+      "name": "Sri Sathya Sai Sowbhagyam",
+      "kind": "ngo",
+      "lat": 21.2099061,
+      "lng": 81.8114341,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/845659967",
+      "name": "Grameena Patana Kendram",
+      "kind": "ngo",
+      "lat": 8.5594431,
+      "lng": 76.9770377,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/846654629",
+      "name": "Grameena Patana Kendram",
+      "kind": "ngo",
+      "lat": 8.5646006,
+      "lng": 76.9910546,
+      "address": "Thiruvananthapuram - Thenmala Road SH 2, Thiruvananthapuram",
+      "hours": ""
+    },
+    {
+      "id": "way/851980700",
+      "name": "ABCC Office",
+      "kind": "ngo",
+      "lat": 25.6759215,
+      "lng": 94.1112808,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/857964388",
+      "name": "NBCC Office",
+      "kind": "ngo",
+      "lat": 25.6843671,
+      "lng": 94.1035116,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/857964389",
+      "name": "NBCC Office",
+      "kind": "ngo",
+      "lat": 25.6842451,
+      "lng": 94.1039521,
+      "address": "Bayavu, Kohima",
+      "hours": ""
+    },
+    {
+      "id": "way/860290062",
+      "name": "Idukki District Government Employees and Pensioners Co-operative Society",
+      "kind": "ngo",
+      "lat": 9.8535507,
+      "lng": 76.9466867,
+      "address": "Thodupuzha - Puliyanmala Road, Painavu",
+      "hours": ""
+    },
+    {
+      "id": "way/860993417",
+      "name": "Senior Citizens' Bhavan",
+      "kind": "ngo",
+      "lat": 9.9725807,
+      "lng": 76.5724364,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/860996016",
+      "name": "Rotary Club, Muvattupuzha",
+      "kind": "ngo",
+      "lat": 9.9722035,
+      "lng": 76.5743669,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/881799302",
+      "name": "WWF-India Field Office, Haldwani",
+      "kind": "ngo",
+      "lat": 29.2235772,
+      "lng": 79.5016242,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/946204057",
+      "name": "mitranikethan foundation",
+      "kind": "ngo",
+      "lat": 11.8159832,
+      "lng": 75.9547765,
+      "address": "vimalanagar po, thavinjal",
+      "hours": ""
+    },
+    {
+      "id": "way/958067497",
+      "name": "ISRLeaders Club",
+      "kind": "ngo",
+      "lat": 20.2752115,
+      "lng": 85.7932751,
+      "address": "Baramunda, Bhubaneswar, Odisha",
+      "hours": "24/7"
+    },
+    {
+      "id": "way/961552969",
+      "name": "WSS Society office",
+      "kind": "ngo",
+      "lat": 11.8404332,
+      "lng": 75.9195997,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/998790364",
+      "name": "All India Fine Arts and Crafts Society",
+      "kind": "ngo",
+      "lat": 28.6177253,
+      "lng": 77.2118322,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1075068781",
+      "name": "District  Nirmithi Kendra",
+      "kind": "ngo",
+      "lat": 10.0168704,
+      "lng": 76.3358779,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1077645710",
+      "name": "Theruvoram Asha Bhavan",
+      "kind": "ngo",
+      "lat": 10.0176222,
+      "lng": 76.3506881,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1085767212",
+      "name": "Fertilisers & Chemicals Travancore Limited",
+      "kind": "ngo",
+      "lat": 10.0748922,
+      "lng": 76.2984806,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1087008972",
+      "name": "Indian Red Cross Society",
+      "kind": "ngo",
+      "lat": 12.9835444,
+      "lng": 77.6234989,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1094016247",
+      "name": "makkiyad ksheerotpadaka sahakarana sangham",
+      "kind": "ngo",
+      "lat": 11.7405864,
+      "lng": 75.9003807,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1095354065",
+      "name": "NSS Karayogam Office",
+      "kind": "ngo",
+      "lat": 9.3669398,
+      "lng": 76.5438487,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1152825057",
+      "name": "Apna Ghar Ashram Pune",
+      "kind": "ngo",
+      "lat": 18.6005347,
+      "lng": 73.7320715,
+      "address": "Bhumkar Das Gurge Road, Hinjawadi",
+      "hours": ""
+    },
+    {
+      "id": "way/1173271554",
+      "name": "Rain Basera",
+      "kind": "rain",
+      "lat": 30.6583728,
+      "lng": 78.5265818,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1188619727",
+      "name": "Shelter for Homeless Men",
+      "kind": "night",
+      "lat": 13.088091,
+      "lng": 80.2842174,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1246325797",
+      "name": "Charvaka Ashramam",
+      "kind": "ngo",
+      "lat": 16.430898,
+      "lng": 80.5372052,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1251792381",
+      "name": "Satvara Samaj Vadi",
+      "kind": "ngo",
+      "lat": 22.0896286,
+      "lng": 69.2782852,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1267493075",
+      "name": "Venniyod Ksheerolpadaka Sahakarana Sangham",
+      "kind": "ngo",
+      "lat": 11.6792122,
+      "lng": 76.0232448,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1340506607",
+      "name": "Rain Basera",
+      "kind": "rain",
+      "lat": 28.7161142,
+      "lng": 77.0630654,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1346845222",
+      "name": "Thevara Social Welfare Organisation",
+      "kind": "ngo",
+      "lat": 9.9334389,
+      "lng": 76.2997856,
+      "address": "Thevara, Kochi, Ernakulam, KL",
+      "hours": ""
+    },
+    {
+      "id": "way/1354211496",
+      "name": "Accept Society",
+      "kind": "ngo",
+      "lat": 13.0739713,
+      "lng": 77.6570917,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1360641769",
+      "name": "narayan seva sansthan",
+      "kind": "ngo",
+      "lat": 24.5659038,
+      "lng": 73.7238148,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1363505242",
+      "name": "India Campus Crusade for Christ",
+      "kind": "ngo",
+      "lat": 13.0149962,
+      "lng": 77.6297184,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1366656628",
+      "name": "Cosmic Culture Research Centre",
+      "kind": "ngo",
+      "lat": 13.0259784,
+      "lng": 77.6363999,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1381026237",
+      "name": "Satya Foundation",
+      "kind": "ngo",
+      "lat": 13.0803046,
+      "lng": 77.6165856,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1418253577",
+      "name": "CLT India",
+      "kind": "ngo",
+      "lat": 13.0763327,
+      "lng": 77.6056416,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1436623604",
+      "name": "Night Shelter",
+      "kind": "night",
+      "lat": 33.9393405,
+      "lng": 75.019593,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1449587798",
+      "name": "Bharathiya Grameen Mahila Sangh",
+      "kind": "ngo",
+      "lat": 12.9638483,
+      "lng": 77.6782345,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1461500487",
+      "name": "Night Shelter",
+      "kind": "night",
+      "lat": 28.6180726,
+      "lng": 77.3096288,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1560962992",
+      "name": "Premaanjali Foundation",
+      "kind": "ngo",
+      "lat": 12.9158694,
+      "lng": 77.5910466,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "way/1594366401",
+      "name": "Rain Basera",
+      "kind": "rain",
+      "lat": 28.5627795,
+      "lng": 77.2072757,
+      "address": "",
+      "hours": ""
+    },
+    {
+      "id": "relation/19507424",
+      "name": "Sambhavna Trust",
+      "kind": "ngo",
+      "lat": 23.2750204,
+      "lng": 77.4057461,
+      "address": "Berasia Road, Bhopal",
+      "hours": ""
+    }
+  ]
+}
