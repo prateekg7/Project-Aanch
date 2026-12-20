@@ -1,0 +1,293 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: SheetLahar Santa area-scoped winter relief operations
+Parameters:
+  Environment:
+    Type: String
+    AllowedValues: [production, demo]
+    Default: production
+    Description: Deploy demo with a separate stack name and synthetic data only.
+  FrontendOrigin:
+    Type: String
+    AllowedPattern: 'https://[a-zA-Z0-9.-]+(:[0-9]+)?|http://localhost(:[0-9]+)?'
+    Description: Exact Amplify HTTPS origin or localhost development origin, without trailing slash.
+  OpenAQApiKey:
+    Type: String
+    Default: ''
+    NoEcho: true
+Conditions:
+  IsDemo: !Equals [!Ref Environment, demo]
+Globals:
+  Function:
+    CodeUri: .
+    Runtime: python3.12
+    Timeout: 30
+    MemorySize: 512
+    Environment:
+      Variables:
+        TABLE_NAME: !Ref ReliefTable
+        ENABLE_DEMO_AUTH: !If [IsDemo, 'true', 'false']
+Resources:
+  ReliefTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: PK, AttributeType: S}
+        - {AttributeName: SK, AttributeType: S}
+        - {AttributeName: GSI1PK, AttributeType: S}
+        - {AttributeName: GSI1SK, AttributeType: S}
+      KeySchema:
+        - {AttributeName: PK, KeyType: HASH}
+        - {AttributeName: SK, KeyType: RANGE}
+      GlobalSecondaryIndexes:
+        - IndexName: GSI1
+          KeySchema:
+            - {AttributeName: GSI1PK, KeyType: HASH}
+            - {AttributeName: GSI1SK, KeyType: RANGE}
+          Projection: {ProjectionType: ALL}
+      StreamSpecification: {StreamViewType: NEW_AND_OLD_IMAGES}
+      TimeToLiveSpecification: {AttributeName: ttl, Enabled: true}
+      PointInTimeRecoverySpecification: {PointInTimeRecoveryEnabled: true}
+  Pool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      AdminCreateUserConfig: {AllowAdminCreateUserOnly: false}
+      UsernameAttributes: [email]
+      AutoVerifiedAttributes: [email]
+  Client:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      UserPoolId: !Ref Pool
+      GenerateSecret: false
+      PreventUserExistenceErrors: ENABLED
+      AllowedOAuthFlowsUserPoolClient: true
+      AllowedOAuthFlows: [code]
+      AllowedOAuthScopes: [openid, email]
+      CallbackURLs: [!Sub '${FrontendOrigin}/']
+      LogoutURLs: [!Sub '${FrontendOrigin}/']
+      SupportedIdentityProviders: [COGNITO]
+  PoolDomain:
+    Type: AWS::Cognito::UserPoolDomain
+    Properties:
+      UserPoolId: !Ref Pool
+      Domain: !Join ['-', ['sheetlahar', !Select [2, !Split ['/', !Ref 'AWS::StackId']]]]
+  SantaGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: SANTA, UserPoolId: !Ref Pool}
+  RunnerGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: RUNNER, UserPoolId: !Ref Pool}
+  CoordinatorGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: COORDINATOR, UserPoolId: !Ref Pool}
+
+  HttpApi:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: !Sub '${AWS::StackName}-api'
+      ProtocolType: HTTP
+      CorsConfiguration:
+        AllowOrigins: [!Ref FrontendOrigin]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowHeaders: [authorization, content-type, x-area-id, x-demo-role, x-demo-user-id]
+        MaxAge: 600
+  Stage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref HttpApi
+      AutoDeploy: true
+      StageName: '$default'
+      DefaultRouteSettings: {ThrottlingBurstLimit: 40, ThrottlingRateLimit: 20}
+  Authorizer:
+    Type: AWS::ApiGatewayV2::Authorizer
+    Properties:
+      ApiId: !Ref HttpApi
+      Name: ReliefCognito
+      AuthorizerType: JWT
+      IdentitySource: ['$request.header.Authorization']
+      JwtConfiguration:
+        Audience: [!Ref Client]
+        Issuer: !Sub 'https://cognito-idp.${AWS::Region}.${AWS::URLSuffix}/${Pool}'
+  Integration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref HttpApi
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt ApiFunction.Arn
+      PayloadFormatVersion: '2.0'
+  PreflightRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: 'OPTIONS /{proxy+}'
+      AuthorizationType: NONE
+      Target: !Sub 'integrations/${Integration}'
+  ProtectedRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: 'ANY /{proxy+}'
+      AuthorizationType: !If [IsDemo, NONE, JWT]
+      AuthorizerId: !If [IsDemo, !Ref 'AWS::NoValue', !Ref Authorizer]
+      Target: !Sub 'integrations/${Integration}'
+  AreasRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: GET /areas
+      Target: !Sub 'integrations/${Integration}'
+  EntranceList:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: GET /entrances
+      Target: !Sub 'integrations/${Integration}'
+  EntranceClosed:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: POST /entrances/closed
+      Target: !Sub 'integrations/${Integration}'
+  CitizenRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: POST /citizen/pin
+      Target: !Sub 'integrations/${Integration}'
+  GatewayPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      FunctionName: !Ref ApiFunction
+      SourceArn: !Sub 'arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${HttpApi}/*/*/*'
+
+  TableAccess:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Action: [dynamodb:GetItem, dynamodb:Query, dynamodb:PutItem, dynamodb:UpdateItem, dynamodb:DeleteItem, dynamodb:ConditionCheckItem, dynamodb:TransactWriteItems, dynamodb:BatchGetItem]
+            Resource: [!GetAtt ReliefTable.Arn, !Sub '${ReliefTable.Arn}/index/*']
+  PinSalt:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      GenerateSecretString: {PasswordLength: 48, ExcludePunctuation: true}
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Handler: backend.api.handler
+      Environment:
+        Variables:
+          OPENAQ_API_KEY: !Ref OpenAQApiKey
+          PIN_SALT: !Sub '{{resolve:secretsmanager:${PinSalt}:SecretString}}'
+          TOPIC_PREFIX: !Join ['-', ['relief', !Select [2, !Split ['/', !Ref 'AWS::StackId']]]]
+      Policies:
+        - !Ref TableAccess
+        - Statement:
+            - Effect: Allow
+              Action: [sns:CreateTopic, sns:Subscribe]
+              Resource: !Join ['', [!Sub 'arn:${AWS::Partition}:sns:${AWS::Region}:${AWS::AccountId}:relief-', !Select [2, !Split ['/', !Ref 'AWS::StackId']], '-*']]
+  StreamFunction:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Handler: backend.cloud_events.stream
+      Timeout: 60
+      Environment:
+        Variables:
+          WORKFLOW_ARN: !Ref FallbackWorkflow
+      Policies:
+        - !Ref TableAccess
+        - StepFunctionsExecutionPolicy: {StateMachineName: !GetAtt FallbackWorkflow.Name}
+        - SQSSendMessagePolicy: {QueueName: !GetAtt StreamFailures.QueueName}
+      Events:
+        Changes:
+          Type: DynamoDB
+          Properties:
+            Stream: !GetAtt ReliefTable.StreamArn
+            StartingPosition: TRIM_HORIZON
+            BatchSize: 20
+            FunctionResponseTypes: [ReportBatchItemFailures]
+            MaximumRetryAttempts: 12
+            BisectBatchOnFunctionError: true
+            DestinationConfig:
+              OnFailure: {Type: SQS, Destination: !GetAtt StreamFailures.Arn}
+  StreamFailures:
+    Type: AWS::SQS::Queue
+    Properties:
+      MessageRetentionPeriod: 1209600
+      SqsManagedSseEnabled: true
+  WorkflowTask:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Handler: backend.cloud_events.workflow
+      Environment:
+        Variables:
+          TOPIC_PREFIX: !Join ['-', ['relief', !Select [2, !Split ['/', !Ref 'AWS::StackId']]]]
+      Policies:
+        - !Ref TableAccess
+        - Statement:
+            - Effect: Allow
+              Action: [sns:CreateTopic, sns:Publish]
+              Resource: !Join ['', [!Sub 'arn:${AWS::Partition}:sns:${AWS::Region}:${AWS::AccountId}:relief-', !Select [2, !Split ['/', !Ref 'AWS::StackId']], '-*']]
+  FallbackWorkflow:
+    Type: AWS::Serverless::StateMachine
+    Properties:
+      Type: STANDARD
+      DefinitionUri: statemachine/dropout_fallback.asl.json
+      DefinitionSubstitutions: {TaskArn: !GetAtt WorkflowTask.Arn}
+      Policies:
+        - LambdaInvokePolicy: {FunctionName: !Ref WorkflowTask}
+  FogEventBus:
+    Type: AWS::Events::EventBus
+    Properties:
+      Name: !Sub '${AWS::StackName}-pre-fog'
+  ScheduledFunction:
+    Type: AWS::Serverless::Function
+    Metadata: {BuildMethod: makefile}
+    Properties:
+      Handler: backend.cloud_events.scheduled
+      Timeout: 300
+      Environment:
+        Variables:
+          OPENAQ_API_KEY: !Ref OpenAQApiKey
+          TOPIC_PREFIX: !Join ['-', ['relief', !Select [2, !Split ['/', !Ref 'AWS::StackId']]]]
+      Policies:
+        - !Ref TableAccess
+        - Statement:
+            - Effect: Allow
+              Action: [sns:CreateTopic, sns:Publish]
+              Resource: !Join ['', [!Sub 'arn:${AWS::Partition}:sns:${AWS::Region}:${AWS::AccountId}:relief-', !Select [2, !Split ['/', !Ref 'AWS::StackId']], '-*']]
+      Events:
+        FogSignal:
+          Type: EventBridgeRule
+          Properties:
+            EventBusName: !Ref FogEventBus
+            Pattern:
+              source: [sheetlahar.dispatch]
+              detail-type: [Refresh pre-fog forecast]
+        Telemetry:
+          Type: Schedule
+          Properties: {Schedule: 'rate(30 minutes)', Input: '{"action":"telemetry"}'}
+        NationalForecast:
+          Type: Schedule
+          Properties: {Schedule: 'rate(1 hour)', Input: '{"action":"national"}'}
+        CutoffSweep:
+          Type: Schedule
+          Properties: {Schedule: 'rate(1 minute)', Input: '{"action":"sweep"}'}
+Outputs:
+  FogBusName: {Value: !Ref FogEventBus}
+  ApiUrl: {Value: !GetAtt HttpApi.ApiEndpoint}
+  CognitoPoolId: {Value: !Ref Pool}
+  CognitoClientId: {Value: !Ref Client}
+  CognitoHostedUrl: {Value: !Sub 'https://${PoolDomain}.auth.${AWS::Region}.amazoncognito.com'}
+  TableName: {Value: !Ref ReliefTable}
+  WorkflowArn: {Value: !Ref FallbackWorkflow}
+  StreamFailureQueue: {Value: !Ref StreamFailures}
+  TopicPrefix: {Value: !Join ['-', ['relief', !Select [2, !Split ['/', !Ref 'AWS::StackId']]]]}

@@ -1,0 +1,200 @@
+{
+  "Comment": "Silent recovery and privately addressed warmth notifications",
+  "StartAt": "ClassifyOutboxEvent",
+  "States": {
+    "ClassifyOutboxEvent": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.kind",
+          "StringEquals": "RECEIPT",
+          "Next": "SendPrivateWarmthReceipt"
+        }
+      ],
+      "Default": "ExpirePledge"
+    },
+    "ExpirePledge": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "expire",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": null,
+      "Next": "MatchStandby"
+    },
+    "MatchStandby": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "standby",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": "$.standby",
+      "Next": "StandbyMatched"
+    },
+    "StandbyMatched": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.standby.matched",
+          "BooleanEquals": true,
+          "Next": "NotifyPrivateStandby"
+        }
+      ],
+      "Default": "ReserveHubStock"
+    },
+    "NotifyPrivateStandby": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "notify_standby",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": null,
+      "End": true
+    },
+    "ReserveHubStock": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "reserve",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": "$.stock",
+      "Next": "StockReserved"
+    },
+    "StockReserved": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.stock.reserved",
+          "BooleanEquals": true,
+          "Next": "AlertAreaRunners"
+        }
+      ],
+      "Default": "EscalateToAreaCoordinators"
+    },
+    "AlertAreaRunners": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "notify_runner",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": null,
+      "End": true
+    },
+    "EscalateToAreaCoordinators": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "notify_coordinator",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": null,
+      "End": true
+    },
+    "SendPrivateWarmthReceipt": {
+      "Type": "Task",
+      "Resource": "${TaskArn}",
+      "Parameters": {
+        "operation": "receipt",
+        "area_id.$": "$.area_id",
+        "event_id.$": "$.event_id"
+      },
+      "TimeoutSeconds": 35,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed",
+            "States.Timeout"
+          ],
+          "IntervalSeconds": 2,
+          "BackoffRate": 2,
+          "MaxAttempts": 4
+        }
+      ],
+      "ResultPath": null,
+      "End": true
+    }
+  }
+}
