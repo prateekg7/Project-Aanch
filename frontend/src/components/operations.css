@@ -1,0 +1,23 @@
+.app .field-spread {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw;padding-block:40px;border-top:1px solid var(--line);align-items:start}
+.field-spread h2 {display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.field-spread :is(div,form,article) {min-width:0;overflow-wrap:anywhere}
+.field-spread article {padding-block:16px;border-bottom:1px solid var(--line)}
+.field-spread p {margin-block:10px;color:var(--muted)}
+.field-spread form {display:grid;gap:16px}
+.field-spread select {max-width:100%}
+.field-spread .late {border-inline-start:4px solid var(--red);padding-inline-start:14px}
+.field-spread .totals-line b {color:var(--accent);font-size:1.3em}
+.field-spread a {text-decoration:underline}
+.field-spread .button-line {flex-wrap:wrap}
+.field-spread input[type=checkbox] {width:1.25rem;height:1.25rem;accent-color:var(--accent)}
+.app .referral {display:flex;gap:4px 16px;flex-wrap:wrap}
+.referral p {flex-basis:100%}
+.referral button {font-size:1rem}
+@media(max-width:800px){.app .field-spread{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media print {
+ body:has(.print-slip)>:not(.print-slip){display:none!important}
+ body:has(.print-slip),html:has(.print-slip){background:white!important;color:black!important}
+ .print-slip {max-width:110mm;padding:8mm;border:1px dashed black;font:14pt/1.45 sans-serif}
+ .print-slip p:first-child {font-size:20pt;font-weight:bold}
+ .print-slip p {margin:0 0 3mm}
+}

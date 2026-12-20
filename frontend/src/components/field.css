@@ -1,0 +1,206 @@
+/* Shared reading scale. Size text to the controls it belongs to. */
+:root {
+  --body-size:clamp(1.0625rem,.78rem + .48vw,1.3125rem);
+  --detail-size:clamp(.975rem,.78rem + .32vw,1.125rem);
+  --action-size:clamp(1.0625rem,.85rem + .4vw,1.25rem);
+}
+body {font-size:var(--body-size)}
+.app :is(small,.private-note,.legend,.legend span,.list-footer,.snapshot,.footer-meta,.metric .muted,.operations-tools) {font-size:var(--detail-size)}
+.app :is(.primary,.small,.role-form label,.role-form legend,.role-form input,.role-form select,.exposures button,.vehicles button,.role-steps li,.impact-note,.night .conditions,.workspaces button,.night .brief-actions) {font-size:var(--action-size)}
+.app .role-options button {padding:14px 9px;gap:4px}
+.app .role-options button svg {width:30px;height:30px}
+.app .role-options:not(.vehicles,.exposures) button {font-size:clamp(1.45rem,2vw,2rem)}
+.app .role-options button small {font-weight:500}
+.app .help-actions button {padding-block:10px}
+.app .help-actions .report-link {padding-block:4px}
+.app .decision .purpose {font-size:clamp(1.125rem,1.48vw,1.5rem);max-width:36ch}
+.app .role-grid {gap:clamp(24px,4.5vw,84px)}
+.role-form .panel-body form {gap:18px}
+.app .role-form .panel-body {gap:16px}
+.app .role-steps li>span {width:36px;height:36px}
+.app .role-options button:hover:enabled {transform:translateY(-3px)}
+.app :is(.section-head,.role-alert) svg {flex-shrink:0}
+.app .night .pin-caption {max-width:70%;right:16%;animation:caption-in .25s ease-out}
+@keyframes caption-in {from{opacity:0;translate:0 5px}}
+.town-pin:focus-visible svg,.town-pin:hover svg {animation:pin-hop .4s ease-out}
+@keyframes pin-hop {50%{translate:0 -9px}}
+.app .zone-bars i {transform-origin:left;animation:fill-meter .55s ease-out}
+@keyframes fill-meter {from{transform:scaleX(0)}}
+.app .zone-bars button:hover {color:var(--accent)}
+.priority-entry [aria-expanded=true]+p {animation:caption-in .25s ease-out}
+.app .area-select {font-size:var(--action-size);min-height:44px}
+.area-select span {max-width:clamp(100px,10vw,190px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.area-picker .section-head {margin-bottom:10px}
+.area-picker[open] {animation:caption-in .24s ease-out}
+.area-search {display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:18px 0}
+.area-search input {flex:1 1 220px;min-width:0}
+.city-results {max-height:min(44dvh,475px);overflow:auto;margin-top:14px;overscroll-behavior:contain}
+.city-results button {width:100%;text-align:left;justify-content:flex-start;padding:13px 12px;border-bottom:1px solid var(--line);font-weight:600}
+.city-results button:hover,.city-results button[aria-current] {background:var(--wash);color:var(--accent)}
+.city-results span {margin-right:auto}
+.city-results span small {display:block;font-weight:400}
+.city-results button:focus-visible {outline-offset:-3px}
+.app .hub-counts {display:grid;gap:3px;color:var(--accent);font-size:var(--detail-size)}
+.field-sprite {overflow:visible;flex:none}
+.packing-art {width:min(74vw,352px);margin:-8px auto}
+.kit-label {max-width:41ch;margin:10px auto}
+.kit-label strong {color:var(--accent);font-size:1.15em}
+.depot-art {width:min(100%,420px)}
+.pin-status {display:flex;align-items:center;gap:14px}
+.location-art {width:clamp(65px,6vw,100px)}
+.pin-status span {font-weight:600}
+.pickup .manifest-trigger {justify-self:start}
+.manifest p {margin:10px 0 16px}
+.manifest fieldset {margin-bottom:24px}
+.manifest legend {color:var(--accent);font-weight:650;font-size:1.1em}
+.manifest label {display:grid;align-items:center;grid-template-columns:auto 7em 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.manifest input {accent-color:var(--accent);width:22px;height:22px}
+.manifest label:has(:checked) {color:var(--accent);background:var(--wash)}
+.manifest label span {font-weight:400}
+.manifest label strong {font-variant-numeric:tabular-nums}
+.app .manifest[open] {animation:caption-in .28s ease-out}
+@media(prefers-reduced-motion:no-preference){
+  .app[data-effects=true] .field-sprite .fold {animation:pack-item .42s ease-out}
+  .app[data-effects=true] .field-sprite .seal {transform-origin:193px 125px;animation:stamp .45s ease-out}
+  .app[data-effects=true] .field-sprite .sparkles {animation:shine 1.6s ease-in-out infinite alternate}
+  .app[data-effects=true] .field-sprite .load-bundle {animation:lift 2.6s ease-in-out infinite}
+  .app[data-effects=true] .field-sprite .signal {transform-origin:56px 58px;animation:ping-site 2s ease-out infinite}
+  .app[data-effects=true] .field-sprite .beacon {animation:pin-hop .52s ease-out}
+  .app[data-effects=true] .field-sprite:hover .porter {transform-origin:272px 183px;animation:wave-over .55s ease-in-out}
+}
+@keyframes pack-item {from{opacity:0;transform:translateY(-54px)}70%{transform:translateY(4px)}}
+@keyframes stamp {from{opacity:0;transform:scale(1.7) rotate(-32deg)}60%{transform:scale(.9)}}
+@keyframes shine {to{opacity:.15}}
+@keyframes lift {45%,60%{transform:translateY(-7px)}}
+@keyframes ping-site {from{opacity:.9;transform:scale(.4)}to{opacity:0;transform:scale(1.9)}}
+@keyframes wave-over {50%{transform:rotate(-4deg)}}
+@media(max-width:1250px){
+  .masthead {column-gap:10px}
+  .workspaces {gap:16px}
+  .app .help-actions :is(.primary,.small) {padding-inline:10px;gap:6px}
+}
+@media(max-width:1140px){
+  .app .workspaces {gap:12px}
+  .app .night .brief-actions {font-size:1rem}
+}
+@media(max-width:900px){
+  .app .role-steps li {font-size:.9375rem;min-width:0;overflow-wrap:anywhere}
+  .app .night .pin-caption {right:4%;max-width:92%;font-size:.875rem}
+  .app .role-grid {gap:24px}
+  .app .citizen-page .role-grid {gap:15px}
+  .app .zone-bars button {font-size:1.025rem}
+  .pickup .manifest-trigger {justify-self:center}
+  .pickup .depot-art {max-width:250px}
+  .app .depot-art {margin:auto}
+}
+@media(max-width:620px){
+  .app .workspaces {gap:4px}
+  .app .workspaces button {font-size:clamp(.95rem,4.1vw,1.1rem)}
+  .app .environment-note {font-size:.75rem}
+  .app .area-select {font-size:1rem}
+  .area-select span {max-width:22vw}
+  .app .appearance {margin-left:0}
+  .app .town-pin {font-size:.86rem}
+  .app .location-tools .small,.app .milestones small {font-size:.93rem}
+  .app .role-options {gap:6px}
+  .app .exposures button {font-size:1rem;padding-inline:4px}
+  .app .metrics .metric .muted {font-size:.9rem}
+  .app .night .decision h2 {font-size:clamp(2.15rem,9.5vw,2.75rem)}
+  .app .help-actions :is(.primary,.small) {padding-inline:7px;font-size:1rem}
+  .app .role-steps {gap:7px}
+  .app .decision .purpose {font-size:1.075rem}
+  .app .manifest label {grid-template-columns:24px auto;gap:5px 12px}
+  .manifest label span {grid-column:2}
+  .app .area-picker .section-head {flex-wrap:nowrap}
+  .app .area-picker .section-head h2 {font-size:1.5rem}
+  .app .route-stop .small {font-size:1rem}
+}
+@media(max-width:430px){
+  .app .area-select {max-width:100%;margin-left:0;order:4;flex:1 0 100%;justify-content:flex-start;min-height:34px;color:var(--accent)}
+  .app .area-select span {max-width:80vw}
+  .app .appearance {margin-left:auto}
+  .app .area-select svg:first-child {display:block}
+}
+@media(max-width:365px) {
+  .app .workspaces button {font-size:.91rem}
+  .app .role-steps li {font-size:.85rem}
+  .app .role-steps li>span {width:30px;height:30px}
+}
+@media print {
+  body:has(.manifest[open]) *:not(:has(.manifest),.manifest,.manifest *) {display:none!important}
+  body:has(.manifest[open]) *:has(.manifest) {
+    display:contents!important;transform:none!important;animation:none!important;
+  }
+  body:has(.manifest[open]) .manifest {
+    position:static;max-height:none;max-width:none;width:100%;overflow:visible;
+    color:black;background:white;margin:0;padding:16px;color-scheme:light;font-size:12pt;text-align:left;
+  }
+  .manifest .button-line,.manifest .section-head button {display:none}
+  .manifest::backdrop {background:white}
+  .manifest fieldset {break-inside:avoid;margin-bottom:12px}
+  .app .manifest label {padding-block:6px;grid-template-columns:24px 7em 1fr;gap:8px}
+  .manifest legend,.manifest p,.manifest label:has(:checked) {color:black}
+}
+
+.short-nav {display:none}
+@media(max-width:620px) {
+  .workspaces .short-nav {display:inline}
+  .workspaces .full-nav {display:none}
+  .app .milestones li {grid-template-columns:22px 1fr;column-gap:14px}
+  .app .milestones li small {grid-column:2}
+  .app .town-pin span {font-size:.82rem}
+}
+@media(max-width:1024px) {
+  .app .site-footer .footer-links {gap:12px}
+}
+.app .night .decision .long-city {font-size:clamp(2rem,3.55vw,4.75rem);text-wrap:balance}
+.app .route-stop button {flex-shrink:0}
+@media(max-width:480px) {
+  .app .route-stop {min-height:164px}
+  .app .route-stop button {max-width:108px}
+  .role-steps li[aria-current] {font-weight:600}
+}
+
+.shift-start {display:grid;gap:14px;padding-block:16px;border-block:1px solid var(--line)}
+.shift-start button {justify-self:start}
+
+.city-weather {border-block:1px solid var(--line);padding:14px 0;margin-block:14px;line-height:1.5}
+.city-weather summary,.city-weather strong {display:flex;align-items:center;gap:10px;flex-wrap:wrap;cursor:pointer}
+.city-weather summary span {color:var(--muted)}
+.city-weather strong {margin-left:auto;color:var(--accent)}
+.city-weather[open] strong svg {transform:rotate(180deg)}
+.city-weather p,.city-weather small {display:block;margin:14px 0 4px}
+.city-weather a,.hub-editor summary {text-decoration:underline;text-underline-offset:4px}
+.hour-bars {display:flex;gap:6px;overflow:auto;padding:4px}
+.hour-bars button {display:flex;flex-direction:column;justify-content:end;align-items:center;gap:6px;min-width:62px;flex:1;border-bottom:3px solid var(--line);height:108px}
+.hour-bars i {width:85%;background:var(--accent);opacity:.58}
+.hour-bars button:is([aria-pressed=true],:hover) {border-color:var(--red);font-weight:700}
+.hour-bars button:is([aria-pressed=true],:hover) i {opacity:1}
+.hub-editor {min-width:0;margin-block:12px}
+.hub-editor summary {cursor:pointer;color:var(--accent);font-weight:600}
+.hub-editor form {display:grid;gap:14px;padding:16px 0}
+.hub-editor input[type=checkbox] {width:20px;min-height:20px;height:20px;vertical-align:middle}
+.hub-editor input,.hub-editor label {min-width:0;max-width:100%}
+#hubs .data-row {overflow-wrap:anywhere;flex-wrap:wrap}
+@media(max-width:740px){
+  .city-weather summary span {width:100%;order:3}
+  .city-weather strong {margin-left:0}
+}
+.city-weather summary small {display:inline;font-weight:400;color:var(--muted)}
+.app[data-role=COORDINATOR] .city-weather ~ .operations-tools {position:static;background:none;color:var(--muted)}
+.app[data-role=COORDINATOR] .city-weather ~ .operations-tools .icon-button {color:var(--accent)}
+.decision .first-shift {max-width:35ch;padding:16px 0;margin-top:24px;border-block:1px solid var(--line)}
+.first-shift p {margin:6px 0}
+
+.city-stations {padding-block:20px;margin-top:18px;border-block:1px dashed var(--line)}
+.city-stations h3 {font-size:clamp(22px,2vw,30px)}
+.city-stations li {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.city-stations li+li {border-top:1px solid var(--line)}
+.city-stations li div:last-child {text-align:end}
+.city-stations b {font-variant-numeric:tabular-nums;font-size:1.25rem}
+.city-stations li small {margin:4px 0 0}
+.city-weather .station-count {color:var(--accent);font-weight:600}
+@media(max-width:550px){
+  .city-stations li {display:block}
+  .city-stations li div:last-child {display:flex;align-items:center;justify-content:space-between;text-align:start;flex-wrap:wrap;margin-top:7px}
+}

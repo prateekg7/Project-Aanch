@@ -1,0 +1,95 @@
+.role-page {display:grid;gap:36px;padding-top:28px}
+.role-grid {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6vw;align-items:center}
+.role-page :is(h2,.role-alert,.location-tools,.private-note,.standby-panel,.route-stop,.packing label) {display:flex;align-items:center;gap:12px}
+.role-form h2,.gift-panel h3 {font-size:clamp(34px,3.2vw,60px);font-weight:700;letter-spacing:-.04em}
+.role-form .section-head>svg {display:none}
+.role-form input,.role-form select {margin-top:6px}
+.role-options,.headcount {display:flex;align-items:stretch;gap:12px;margin-top:8px}
+.role-options button,.headcount button {padding:12px 6px;flex:1;flex-direction:column;font-size:22px;font-weight:600;background:var(--wash);border-bottom:3px solid transparent}
+.role-options button[aria-pressed=true] {border-color:var(--accent);color:var(--accent)}
+.role-options button:hover:enabled {background:var(--line)}
+.vehicles button,.exposures button {font-size:16px}
+.role-steps {display:flex;gap:12px;align-items:center}
+.role-steps li {display:flex;align-items:center;gap:10px;flex:1;color:var(--muted)}
+.role-steps li:last-child {flex:0 0 auto}
+.role-steps li>span,.route-stop>b {display:grid;place-items:center;width:30px;height:30px;flex:none;background:var(--wash)}
+.role-steps li[data-reached=true]>span {background:var(--accent);color:var(--bg)}
+.role-steps li[aria-current] {font-weight:bold;color:var(--accent)}
+.role-steps li>div {flex:1;background:var(--line);height:2px}
+.role-steps i {display:block;height:100%;background:var(--accent);transform-origin:left}
+.feature-panel,.wish-content,.gift-preview {display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.gift-preview {max-width:39ch}
+.gift-art {width:min(100%,530px);animation:unwrap .5s ease-out}
+@keyframes unwrap {from{transform:rotate(-6deg) scale(.86)}}
+.gift-panel .button-line,.packing {justify-content:center}
+.private-note {font-size:14px;color:var(--muted)}
+.standby-panel,.role-alert,.location-tools,.packing {flex-wrap:wrap}
+.standby-panel,.location-tools {justify-content:space-between}
+.standby-panel {padding-block:24px}
+.standby-panel p {margin-top:8px}
+.packing {display:flex;gap:14px}
+.packing input {accent-color:var(--accent);width:20px;height:20px}
+.packing legend {color:var(--accent);margin:auto auto 8px}
+.packing label {cursor:pointer}
+.impact-note {font-size:18px;color:var(--accent);max-width:42ch}
+.role-alert {color:var(--muted)}
+.role-alert strong,.role-alert svg {color:var(--accent)}
+.role-alert.restricted strong,.role-alert.restricted svg {color:var(--red)}
+.runner-page .role-alert span:last-child {margin-left:auto}
+.runner-art {width:min(86%,390px);animation:ride .7s ease-out}
+@keyframes ride {from{transform:translateX(-20%);opacity:0}}
+.itinerary {width:100%;max-width:660px}
+.route-stop {min-height:114px;text-align:left;position:relative}
+.route-stop:nth-child(even) {flex-direction:row-reverse;text-align:right}
+.route-stop b {background:var(--red);color:var(--bg);border-radius:50%;z-index:1}
+.route-stop small {display:block}
+.road {position:absolute;top:50%;left:15px;width:calc(100% - 30px);height:100%;overflow:visible;pointer-events:none;z-index:-1;transform:scaleX(1.25)}
+.route-stop:nth-child(even) .road {transform:scaleX(-1.25)}
+.road path {vector-effect:non-scaling-stroke;stroke:var(--line);stroke-width:12;fill:none}
+.road path+path {stroke:var(--accent);stroke-width:2;stroke-dasharray:6 6;animation:route-flow 1s linear infinite}
+@keyframes route-flow {to{stroke-dashoffset:-24}}
+.citizen-page .location-panel {grid-column:2;grid-row:1;min-width:0}
+.location-tools {margin-top:15px}
+.citizen-page .leaflet-container {height:clamp(400px,58vh,760px)}
+.headcount button {color:var(--accent)}
+.headcount #people {width:40%;text-align:center;font-size:24px;margin:0}
+@media(max-width:900px) {
+  .role-page {gap:24px;padding-top:12px}
+  .role-grid {grid-template-columns:100%;gap:36px}
+  .role-grid>* {min-width:0}
+  .role-steps {gap:4px;align-items:flex-start}
+  .role-steps li,.role-steps li:last-child {font-size:12px;text-align:center;flex:1;flex-direction:column;gap:6px}
+  .role-steps li>div {display:none}
+  .gift-panel {grid-row:1}
+  .santa-page:has(.packing) .role-form {grid-row:2}
+  .gift-art,.runner-art {max-width:290px}
+  .citizen-page .location-panel {grid-column:1}
+  .citizen-page .leaflet-container {height:330px}
+  .location-tools {font-size:14px}
+  .runner-page .role-alert span:last-child {margin-left:0}
+  .runner-page:has(.route-stop) .route-panel {grid-row:1}
+  .route-stop {min-height:145px;gap:8px}
+  .route-stop .small {font-size:14px;padding:6px}
+}
+.assigned-kit .gift-panel h2 {font-size:clamp(38px,4vw,64px)}
+.assigned-kit .gift-art {width:min(380px,82%)}
+.assigned-kit .wish-content {gap:9px}
+.assigned-kit .packing {font-size:18px}
+.standby-panel .role-options button {font-size:16px;padding:8px 14px}
+.pickup {display:grid;gap:20px}
+@media(max-width:900px) {
+  .runner-page .role-grid:has(.pickup) .route-panel {grid-row:2}
+  .pickup {justify-items:center;text-align:center}
+  .pickup .runner-art {width:190px}
+}
+.citizen-page .location-tools {margin:0;justify-content:flex-start}
+.citizen-page .location-tools .small {padding-inline:10px;font-size:15px}
+@media(max-width:900px) {
+  .citizen-page .role-grid {display:flex;flex-direction:column;align-items:stretch;gap:16px}
+  .citizen-page .role-form,.citizen-page .panel-body {display:contents}
+  .citizen-page .location-panel {order:1}
+  .citizen-page .panel-body :is(form,.feedback) {order:2}
+  .citizen-page .section-head {margin:0}
+  .citizen-page .location-tools {gap:8px}
+  .citizen-page .location-tools .small {font-size:14px;padding:8px;gap:5px}
+}

@@ -1,0 +1,52 @@
+.kit-journey {padding-block:14px 22px;border-bottom:1px solid var(--line)}
+.kit-journey h2 small {font-weight:450;letter-spacing:.03em}
+.milestones {display:flex;gap:22px;flex-wrap:wrap;margin:22px 0}
+.milestones li {display:grid;grid-template-columns:24px auto;align-items:center;gap:4px 8px;flex:1 0 164px}
+.milestones li small {grid-column:2}
+.milestones svg {color:var(--accent)}
+.milestones [aria-current] strong {color:var(--accent)}
+.milestones [aria-current] svg {background:var(--accent);color:var(--bg);padding:3px;width:23px;height:23px;animation:arrive .4s ease-out}
+.kit-journey>small {display:flex;align-items:center;gap:7px;margin-top:8px}
+@media(max-width:620px){
+  .milestones {display:grid;gap:10px}
+  .milestones li {grid-template-columns:20px 1fr auto;font-size:14px}
+  .milestones li small {grid-column:auto;font-size:12px}
+}
+.recovery-log h2,.snapshot,.resolution {display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.recovery-log h2 {font-size:22px;margin-bottom:8px}
+.recovery-log ol {margin:18px 0 0 8px;padding-left:20px;border-left:2px solid var(--line)}
+.recovery-log li {position:relative;padding:0 0 22px}
+.recovery-log li:before {content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;background:var(--red);border-radius:50%}
+.snapshot {font-size:14px;margin-block:10px;color:var(--muted)}
+.snapshot b {color:var(--ink)}
+.resolution {flex-direction:column;align-items:flex-start;gap:3px;color:var(--accent)}
+.resolution button {text-align:left;padding-left:0}
+.data-row:focus {background:var(--wash);outline:2px solid var(--accent)}
+.citizen-page[lang=hi],.language {font-family:"Outfit Variable","Tiro Devanagari Hindi",sans-serif;line-height:1.65}
+.citizen-page[lang=hi] h2 {line-height:1.4}
+.citizen-page .mapless {display:flex;flex-direction:column;align-items:stretch;gap:16px;max-width:640px;width:100%;margin:auto}
+.citizen-page .language {font-size:16px;display:flex}
+.draft {display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-weight:400}
+.draft input {width:20px;height:20px;flex:none;accent-color:var(--accent)}
+.landmarks button {display:flex;text-align:left}
+.report-review {max-width:520px}
+.report-review p {margin-block:16px}
+.route-comparison .fields,.route-comparison>button,.route-options {margin-block:18px}
+.route-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.route-options section {display:flex;flex-direction:column;align-items:flex-start;gap:8px;border-top:2px solid var(--accent);padding-top:16px}
+.route-options h3 {color:var(--accent)}
+.route-options ol {margin-bottom:12px;list-style:decimal;padding-left:20px}
+.route-options button {margin-top:auto}
+@media(max-width:620px){
+  .route-options {grid-template-columns:1fr}
+  .scenario-dialog {padding:20px}
+}
+
+.citizen-page .section-head {align-items:baseline;gap:8px}
+.citizen-page .section-head h2 {font-size:clamp(27px,3vw,48px)}
+.citizen-page .language {padding:6px 12px}
+.citizen-page .location-tools .text-button {padding:0;min-height:30px}
+.citizen-page .role-form .panel-body {gap:16px}
+.citizen-page .role-form .landmarks small {display:block;margin-top:6px}
+.kit-journey .receipt-link {margin-top:8px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.recovery-log li>strong {margin-right:6px}

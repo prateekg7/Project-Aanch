@@ -1,0 +1,79 @@
+.workspace-dock {
+  position:fixed;
+  z-index:520;
+  bottom:max(18px,env(safe-area-inset-bottom));
+  left:50%;
+  transform:translateX(-50%);
+  --rim:color-mix(in srgb,var(--ink) 22%,transparent);
+}
+.desktop-dock {
+  display:flex;
+  align-items:flex-end;
+  gap:12px;
+  height:84px;
+  padding:0 16px 12px;
+  border:1px solid var(--rim);
+  border-radius:26px;
+  background:linear-gradient(#ffffff0e,transparent),color-mix(in srgb,var(--panel) 92%,transparent);
+  backdrop-filter:blur(18px) saturate(140%);
+}
+.workspace-dock .dock-icon {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  border-radius:17px;
+  background:transparent;
+  color:var(--ink);
+}
+.dock-icon svg {
+  width:59%;
+  height:59%;
+  max-width:none;
+  flex:none;
+}
+.desktop-dock .dock-icon:hover {background:var(--wash)}
+.workspace-dock .dock-icon[aria-current] {
+  background:linear-gradient(150deg,#20835f,#0c503b);
+  color:white;
+}
+.desktop-dock .dock-icon[aria-current]::after {
+  content:"";
+  position:absolute;
+  bottom:-8px;
+  width:18px;
+  height:3px;
+  background:var(--red);
+}
+.workspace-dock .dock-icon:focus-visible {outline:3px solid var(--accent);outline-offset:2px}
+.dock-tooltip {
+  position:absolute;
+  left:50%;
+  translate:-50% 0;
+  bottom:calc(100% + 14px);
+  padding:7px 12px;
+  font-size:15px;
+  font-weight:550;
+  white-space:nowrap;
+  color:var(--ink);
+  background:var(--panel);
+  border:1px solid var(--rim);
+  border-radius:9px;
+  pointer-events:none;
+}
+.mobile-dock {display:none}
+@media(max-width:767px) {
+  .workspace-dock {left:12px;transform:none}
+  .desktop-dock {display:none}
+  .mobile-dock {display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+  .mobile-dock .dock-icon {
+    width:clamp(44px,15dvh,56px);
+    aspect-ratio:1;
+    background-color:var(--panel);
+    border:1px solid var(--rim);
+  }
+  .mobile-dock .dock-trigger {order:1;background:var(--ink);color:var(--bg)}
+  .dock-trigger[aria-expanded=true] svg {transform:rotate(180deg)}
+  .mobile-dock .dock-tooltip {left:calc(100% + 8px);bottom:auto;translate:none;pointer-events:auto}
+}

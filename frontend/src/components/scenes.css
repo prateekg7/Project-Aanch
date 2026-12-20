@@ -1,0 +1,24 @@
+.field-scene {display:block;width:100%;height:auto;max-height:218px;pointer-events:none}
+.field-scene.gift,.field-scene.runner,.field-scene.report {max-height:145px}
+.field-scene .mist {transition:opacity .4s;filter:blur(8px)}
+@media(prefers-reduced-motion:no-preference){
+  .field-scene .unload {animation:settle .36s ease-out backwards}
+  .field-scene .arrive {animation:arrive .55s ease-out}
+  @keyframes settle {from{transform:translateY(-15px);opacity:0}75%{transform:translateY(2px)}}
+  @keyframes arrive {from{transform:translateX(-115px);opacity:0}}
+}
+.app .policy-section {max-width:1400px}
+.fog-layout {display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.fog-layout aside {display:grid;gap:12px}
+.app .fog-layout input[type=range] {padding:0;accent-color:var(--accent);cursor:ew-resize;width:100%}
+.app .comparison button {display:block;text-align:start;padding:14px;background:var(--wash);color:var(--ink);border-bottom:3px solid transparent}
+.app .comparison button.chosen {border-bottom-color:var(--accent);border-left:none;color:var(--accent)}
+.app .comparison span {font-weight:700}
+.hub-adjust {display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hub-adjust output {margin-inline-end:auto;font-weight:700}
+@media(max-width:850px){.fog-layout{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+#hubs:has(.hub-editor[open]) > .field-scene {display:none}
+.app .fog-layout aside {min-width:0}
+.app .fog-layout .comparison {grid-template-columns:repeat(2,minmax(0,1fr))}
+.app .fog-layout .comparison button {overflow-wrap:anywhere}
