@@ -1,0 +1,47 @@
+[
+  {
+    "identity": {
+      "id": "nulm/32-ctl32-10",
+      "name": "SNEHABHAVAN",
+      "city": "Kochi",
+      "state": "Kerala",
+      "category": "Men",
+      "address": "12/352 THAREBHAGAM PALLURUTHY"
+    },
+    "osm": "way/798302479",
+    "lat": 9.9225147,
+    "lng": 76.2733751,
+    "institution": true,
+    "evidence": "Don Bosco Snehabhavan building, Palluruthy, Kochi 682006. Operator distinguishes the separate KSRTC annex. https://www.dbsnehabhavan.org/Contact/"
+  },
+  {
+    "identity": {
+      "id": "nulm/32-ctl35-13",
+      "name": "St Marys Balika Bhavan",
+      "city": "Kollam",
+      "state": "Kerala",
+      "category": "Women",
+      "address": "2 Thirumullavarom KOLLAM"
+    },
+    "osm": "way/837298233",
+    "lat": 8.8994943,
+    "lng": 76.5515422,
+    "institution": true,
+    "evidence": "St. Mary’s Balika Bhavan building, Thirumullavaram Road, Kollam. Specific facility name, locality and city agree with the DAY-NULM listing."
+  },
+  {
+    "identity": {
+      "id": "nulm/32-ctl32-9",
+      "name": "SNEHA BHAVAN ANNEX",
+      "city": "Kochi",
+      "state": "Kerala",
+      "category": "Men",
+      "address": "63 SALIM RAJ ROAD NEAR KSRTC BUS STAND ,ERNAKULAM GANDHINAGAR , KERALA"
+    },
+    "osm": "way/1345139785",
+    "lat": 9.9775846,
+    "lng": 76.2904238,
+    "institution": true,
+    "evidence": "Named Snehabhavan Annexe shelter building near Ernakulam KSRTC. Operator confirms the annex is separate from Palluruthy. https://www.dbsnehabhavan.org/Contact/"
+  }
+]

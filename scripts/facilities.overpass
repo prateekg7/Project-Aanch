@@ -1,0 +1,6 @@
+[out:json][timeout:120];
+(
+  nwr["amenity"="social_facility"]["name"](6,68,38,98);
+  nwr["social_facility"]["name"](6,68,38,98);
+);
+out center;

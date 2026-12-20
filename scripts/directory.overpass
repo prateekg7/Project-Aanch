@@ -1,0 +1,9 @@
+[out:json][timeout:120];
+area["ISO3166-1"="IN"]["admin_level"="2"]->.india;
+(
+  nwr["social_facility"="shelter"](area.india);
+  nwr["office"="ngo"](area.india);
+  nwr["amenity"="shelter"]["shelter_type"~"homeless|night"](area.india);
+  nwr["name"~"rain *baser|night shelter|रैन *बसेर|shelter for urban homeless",i](area.india);
+);
+out center;
